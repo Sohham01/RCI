@@ -1,6 +1,6 @@
 # Reddit Community Intelligence (RCI)
 
-[![CI — Backend Tests & Vercel Entrypoint Audit](https://github.com/Sohham01/AI_Project/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohham01/AI_Project/actions/workflows/ci.yml)
+[![CI — Backend Tests & Vercel Entrypoint Audit](https://github.com/Sohham01/RCI/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohham01/RCI/actions/workflows/ci.yml)
 ![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab?style=flat&labelColor=1e2235)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.141-009688?style=flat&labelColor=1e2235)
 ![Corpus v6.1.0](https://img.shields.io/badge/studio%20corpus-v6.1.0%20%C2%B7%20365%20threads%20%C2%B7%203%2C557%20comments-4338ca?style=flat&labelColor=1e2235)
@@ -10,7 +10,7 @@
 
 **Multilingual research studio for anonymized & pseudonymized public Reddit discussions** around **IIM Sambalpur** and Indian MBA/CAT communities. **V6.2 (`v6.1.0` Studio corpus)** delivers **100% strictly inductive, zero-leakage Track A 5-fold ensembles** (`MuRIL-DAPT-WWM-8ep` + `XLM-RoBERTa-base`; `64.62%` strict 3-seed / `65.01%` V6.0 OOF-selected Macro F1; `0/44` test-thread DAPT overlap; `0` synthetic rows), **dual topic discovery** preserving **10-factor NMF v1** alongside **35 human-reviewed BERTopic v1 clusters** (`intfloat/multilingual-e5-small`, `4.51/5.0` mean coherence, `1,320` explicit `-1` outliers), **Span-Level Multilingual LID** (`88.1%` real acc / `95.8%` selective / `100%` script), **Context-Aware Gen-Z Slang & Affect-Emoji Normalization**, a **Multilingual-E5 Contextual Issue–Solution Mapper** (`951` links across `282` clusters, `86.57%` F1), an **8-Signal Explainable Unresolved-Issue Engine** (`0.00%` false resolution claims, `26` contradictory threads), and a **dual-theme Dusk Dark / Daylight Bone SaaS Studio** with GZip + CDN caching (`11.8×` payload cut), client-side CSV/Markdown export, and zero-ML serving on both **Vercel** and **Docker Compose**. Alongside the pinned Studio release, the **V6.3–V6.7 Research Track** expands authentic zero-leakage coverage to **`1,824` real threads / `25,160` comments (`6:1` thread-grouped split)**, pretrains **4-epoch LLRD `10×` WWM DAPT** backbones (`67.31%` 7-fold OOF), and benchmarks **TF-IDF vs. Dense Multilingual Embeddings vs. Feature-Gated Hybrid Fusion** (`+11.01` to `+15.18 pp` over TF-IDF).
 
-[Live Studio (Vercel)](https://rci-ten.vercel.app/app/) · [Academic Deliverables Package](docs/academic_submission/README.md) · [System Architecture](#system-architecture) · [4-Architecture Benchmarks](#4-architecture-benchmarks-on-real-held-out-reddit-comments) · [V6.3–V6.7 Research Cycle](#v63v67-corpus-expansion--experimental-model-research) · [Deployment & Security](#deployment--security) · [Quickstart](#quickstart)
+[Live Studio (Vercel)](https://rci-ten.vercel.app/app/) · [Technical Article](docs/ARTICLE_ZERO_LEAKAGE_EVALUATION.md) · [Academic Deliverables Package](docs/academic_submission/README.md) · [System Architecture](#system-architecture) · [4-Architecture Benchmarks](#4-architecture-benchmarks-on-real-held-out-reddit-comments) · [V6.3–V6.7 Research Cycle](#v63v67-corpus-expansion--experimental-model-research) · [Deployment & Security](#deployment--security) · [Quickstart](#quickstart)
 
 ![Reddit Community Intelligence Studio Overview](docs/demo_screenshots/overview-v3-desktop.png)
 
