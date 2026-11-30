@@ -203,6 +203,8 @@ ml/artifacts/*/
 !ml/artifacts/v6_6_experiments/**
 !ml/artifacts/v6_7_tfidf_vs_embedding/
 !ml/artifacts/v6_7_tfidf_vs_embedding/**
+!ml/artifacts/v6_8_multiseed_ensemble/
+!ml/artifacts/v6_8_multiseed_ensemble/**
 ml/artifacts/registry.json
 ml/artifacts/**/trainer_metadata.json
 

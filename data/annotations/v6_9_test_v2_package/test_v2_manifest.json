@@ -1,0 +1,88 @@
+{
+  "package_id": "rci-v6.9-test-v2-blind-25",
+  "role": "held_out_test_v2",
+  "annotation_status": "pending_human_annotation",
+  "synthetic_labels_generated": false,
+  "model_predictions_included": false,
+  "seed_salt": "rci-test-v2-blind-25::20261130",
+  "n_items": 25,
+  "n_threads": 25,
+  "max_comments_per_thread": 1,
+  "source_split": "corpus_v6_5.test_pool",
+  "subreddit_quotas": {
+    "catpreparation": 8,
+    "ipmat": 6,
+    "mbaindia": 4,
+    "iimcatprep": 2,
+    "iim_specific": 2,
+    "cat_misc": 1,
+    "academia": 1,
+    "regional": 1
+  },
+  "subreddit_distribution": {
+    "Bhubaneswar": 1,
+    "CATPrep": 1,
+    "CATpreparation": 8,
+    "IIMCATPreparation": 2,
+    "IIMCalcutta": 2,
+    "IPMATtards": 6,
+    "Indian_Academia": 1,
+    "MBAIndia": 4
+  },
+  "language_distribution": {
+    "bn-en": 1,
+    "en": 17,
+    "hi-en": 7
+  },
+  "code_mixed_items": 8,
+  "parent_context_available": 4,
+  "leakage_checks": {
+    "all_threads_in_v65_test_pool": true,
+    "train_pool_overlap": 0,
+    "dapt_pretraining_overlap": 0,
+    "v1_frozen_test_overlap": 0,
+    "v1_trainval_overlap": 0,
+    "v69_human_batches_overlap": 0,
+    "blind_185_overlap": 0
+  },
+  "evaluation_plan": {
+    "test_v1_frozen_n": 92,
+    "promotable_quarantined_test_pool_rows": 32,
+    "test_v2_new_items": 25,
+    "projected_combined_test_n": 149,
+    "current_trainval_n": 875,
+    "projected_trainval_to_test_ratio": 5.872,
+    "reporting": "Report Test-V1 (n=92) unchanged for historical comparability, plus Test-V1+V2 combined."
+  },
+  "post_ids": [
+    "post_v63_0067",
+    "post_v63_0071",
+    "post_v63_0110",
+    "post_v63_0267",
+    "post_v63_0303",
+    "post_v63_0339",
+    "post_v63_0362",
+    "post_v64_0175",
+    "post_v64_0218",
+    "post_v64_0240",
+    "post_v64_0273",
+    "post_v64_0362",
+    "post_v64_0372",
+    "post_v64_0388",
+    "post_v64_0440",
+    "post_v64_0487",
+    "post_v64_0519",
+    "post_v65_0063",
+    "post_v65_0168",
+    "post_v65_0173",
+    "post_v65_0298",
+    "post_v65_0342",
+    "post_v65_0353",
+    "post_v65_0408",
+    "post_v65_0425"
+  ],
+  "files": [
+    "test_v2_blind_25.xlsx",
+    "test_v2_blind_25.csv"
+  ]
+}

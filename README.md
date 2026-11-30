@@ -25,7 +25,7 @@
 | **100% Real Labeled Training & Test Set** | Tracked [data/annotations/real_reddit_labeled_v1/](data/annotations/real_reddit_labeled_v1/master_labeled_v1.csv) — **459 single-curator rubric-reviewed real Reddit comments across 200 threads** (`367` 5-fold group-aware CV trainval / `92` untouched frozen real held-out test across `37` unseen threads, `0` synthetic rows; contains `0` paired second-human judgments). A 50-item blind review on Track B V2 (1 human reviewer vs. Pass-1 rubric) failed `0/5` threshold gates ([V5_HUMAN_IAA_REPORT.md](docs/V5_HUMAN_IAA_REPORT.md)), so Track B V2 stays blocked; V6.3 ships an 80-item blind Round-2 two-annotator package ([README_ANNOTATION_PACKAGE.md](data/annotations/v6_3_package/README_ANNOTATION_PACKAGE.md)) to compute true multi-human IAA. |
 | **Strictly Inductive WWM DAPT & NMF** | **MuRIL-DAPT-WWM-8ep** (`##`-aligned Whole-Word Masking, **44 frozen-test & same-title threads / 749 comments strictly excluded, `0` overlap**) trained on `2,135` unlabeled texts reduced **unseen thread-grouped WWM validation perplexity `88.32 → 25.23`** on `347` unseen texts; **10-cluster NMF** (`8,000`-term vocab) fit directly on real comments |
 | **V6.1 Production Models & Calibration** | **5-fold pure neural ensembles (`64.62%` strictly unbiased 3-seed mean / `65.01%` V6.0 pure neural / `64.38%` Stage 3 OOF-selected; `65.59%` post-hoc diagnostic check on V6.1; `+5.14` to `+6.11 pp` vs. transductive V5 `59.48%`)**: `MuRIL-DAPT-WWM` (`parent_pair + ASL + OOF Platt` on Issue, `ASL + OOF Platt` on Emotion, `CE-weighted` on Sentiment) + **`XLM-RoBERTa-base`** (zero DAPT, OOF winner on **Solution `84.57%`** & **Response `56.42%`**!). Achieves **`0.059` mean 5-bin ECE**, `72.2%` live mean confidence (`915` high / `2,459` medium / `183` low), and `859` cosine-linked issue–solution edges (`951` V6 E5 links) |
-| **Automated Verification** | **2,238 offline tests** (`973` subtests) + **`42/42` optional-ML suite checks (`0` skipped)** + **`16/16` Vercel zero-ML checks** + **7/7 automated Pipeline Integrity Checks** + HTTP security headers + zero-PII/URL/secret CI gates |
+| **Automated Verification** | **2,242 offline tests** (`973` subtests) + **`46/46` optional-ML suite checks (`0` skipped)** + **`16/16` Vercel zero-ML checks** + **7/7 automated Pipeline Integrity Checks** + HTTP security headers + zero-PII/URL/secret CI gates |
 
 ---
 
@@ -109,6 +109,7 @@ While production Studio APIs and the frozen `n = 92` (`37`-thread) benchmark rem
 | **V6.3 Expansion** | `816` (`+451`) | `7,570` (`+4,013`) | Rebalanced `r/IIMSambalpurUG` (`57.8% → 25.9%`); Bengali/Odia/Hinglish coverage; v2 SHA-256 embedding cache | [V6_3_DATASET_EXPANSION_REPORT.md](docs/V6_3_DATASET_EXPANSION_REPORT.md) |
 | **V6.4 IIM Expansion** | `1,342` (`+526`) | `16,678` (`+9,108`) | `15` dedicated IIM/CAT/IPMAT communities (`r/IIMCalcutta`, `r/IIMLucknow`, `r/IIMMumbai`, `r/IPMATtards`) | [V6_4_IIM_CORPUS_EXPANSION_REPORT.md](docs/V6_4_IIM_CORPUS_EXPANSION_REPORT.md) |
 | **V6.5 `6:1` Corpus** | **`1,824` (`+482`)** | **`25,160` (`+8,482`)** | Thread-grouped **`6:1` split (`1,563` `train_pool` : `261` `test_pool` = `5.99 : 1`)** + [`+185` blind human package](data/annotations/v6_5_package/blind_185_to_6_1/blind_185_manifest.json) (`552 : 92 = 6.00 : 1`) | [V6_5_6_1_CORPUS_AND_BENCHMARK_REPORT.md](docs/V6_5_6_1_CORPUS_AND_BENCHMARK_REPORT.md) |
+| **V6.9 Human Batches** *(in progress)* | `291` *(new/linked)* | **`+508` (`875` total `trainval`)** | Incremental `.xlsx`/`.csv` intake (`batch_001`–`batch_007`, **`9.51 : 1`** vs. frozen `n = 92` test + `36` adjudication + `105` split-quarantined; `0` raw IDs / `0` test overlap) | [human_labeled_batches_v6_9/README.md](data/annotations/human_labeled_batches_v6_9/README.md) |
 
 ### 2. Controlled `6:1` (`7-Fold` Group CV) Representation & Architecture Progression
 
@@ -128,9 +129,12 @@ All experimental models below are trained strictly on `trainval (n = 367, 163 th
 | **V6.7** | `mlp_hybrid_gated` | **Feature-Gated Hybrid MLP (`SVD-128 TF-IDF ⊕ Tri-Emb`)** | `63.79%` | `58.45%` *(`57.15%` Code-Mix OOF)* | **`0.0360`** |
 | **V6.7** | `mlp_emb_tri_1920` | **PyTorch Residual MLP on Frozen Tri-Encoder (`1,920d`)** | **`64.49%`** | `59.36%` *(`+15.18 pp` vs TF-IDF)* | `0.0529` |
 | **V6.6** | `v61_ref_7fold` *(1-seed ref)* | Unfrozen V6.1 Backbones (1-seed × 7-fold baseline) | `62.60%` | `63.06%` | `0.0662` |
-| **V6.6** | **`v6.6_max_oof` (4-Ep LLRD DAPT)** | **4-Ep LLRD `10×` WWM DAPT (`ppl 23.89 / 23.12`) + Nested Stacking** | **`67.31%`** | **`64.44%`** *(`+1.38 pp` vs 7F ref)* | `0.0653` |
+| **V6.6** | **`v6.6_max_oof` (4-Ep LLRD DAPT)** | **4-Ep LLRD `10×` WWM DAPT (`ppl 23.89 / 23.12`) + Nested Stacking** | `67.31%` | `64.44%` *(`+1.38 pp` vs 7F ref)* | `0.0653` |
+| **V6.8** | `champ_3seed_21m` *(105 models)* | **3-Seed × 7-Fold (`21m/task`) Primary 4-Ep DAPT Champions** | `66.07%` | **`64.97%`** *(`82.10%` Solution)* | **`0.0521`** |
+| **V6.8** | `dual_neural_56m` *(280 models)* | **5-Seed Primary (`35m`) + 3-Seed Complement (`21m`) Pure Neural** | `67.20%` | `64.73%` *(`61.27%` Emotion)* | `0.0624` |
+| **V6.8** | **`tri_neural_emb_77m` *(385 models)*** | **Multi-Seed Dual-Neural (`56m`) + V6.7 Tri-Embedding (`21m`)** | **`68.54%`** | **`65.47%`** *(`64.45%` Response, `p=0.995`)* | `0.0674` |
 
-- **Detailed Research Reports:** [V6.3 Master Implementation](docs/V6_3_IMPLEMENTATION_REPORT.md) · [V6.3 BERTopic Stability](docs/V6_3_BERTOPIC_STABILITY_REPORT.md) · [V6.3 XGBoost CV](docs/V6_3_XGBOOST_BENCHMARK_REPORT.md) · [V6.3 Linking & Resolution](docs/V6_3_LINKING_AND_RESOLUTION_EVAL_REPORT.md) · [V6.4 PyTorch BiGRU & Keras 3 Multi-Task](docs/V6_4_PYTORCH_KERAS_BENCHMARK_REPORT.md) · [V6.5 `6:1` Split & 7-Fold CV](docs/V6_5_6_1_CORPUS_AND_BENCHMARK_REPORT.md) · [V6.6 `10×` LLRD WWM DAPT & Stacking](docs/V6_6_DAPT10X_GATED_CONTEXT_STACKING_REPORT.md) · [V6.7 TF-IDF vs. Embeddings vs. Hybrid Fusion](docs/V6_7_TFIDF_VS_EMBEDDING_BENCHMARK_REPORT.md)
+- **Detailed Research Reports:** [V6.3 Master Implementation](docs/V6_3_IMPLEMENTATION_REPORT.md) · [V6.3 BERTopic Stability](docs/V6_3_BERTOPIC_STABILITY_REPORT.md) · [V6.3 XGBoost CV](docs/V6_3_XGBOOST_BENCHMARK_REPORT.md) · [V6.3 Linking & Resolution](docs/V6_3_LINKING_AND_RESOLUTION_EVAL_REPORT.md) · [V6.4 PyTorch BiGRU & Keras 3 Multi-Task](docs/V6_4_PYTORCH_KERAS_BENCHMARK_REPORT.md) · [V6.5 `6:1` Split & 7-Fold CV](docs/V6_5_6_1_CORPUS_AND_BENCHMARK_REPORT.md) · [V6.6 `10×` LLRD WWM DAPT & Stacking](docs/V6_6_DAPT10X_GATED_CONTEXT_STACKING_REPORT.md) · [V6.7 TF-IDF vs. Embeddings vs. Hybrid Fusion](docs/V6_7_TFIDF_VS_EMBEDDING_BENCHMARK_REPORT.md) · [V6.8 Multi-Seed Ensemble Promotion](docs/V6_8_MULTISEED_ENSEMBLE_PROMOTION_REPORT.md)
 
 ---
 
@@ -182,13 +186,14 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000
 python backend/build_live_corpus_artifacts.py --dataset-version 6.0.0 --dapt-epochs 8 --muril-epochs 6
 ```
 
-### 4. Reproducing V6.6 `10×` WWM DAPT & V6.7 TF-IDF vs. Embedding Benchmarks
+### 4. Reproducing V6.6–V6.8 `10×` WWM DAPT, Embedding & Multi-Seed Benchmarks
 
 ```bash
 # Requires optional ML extras (backend/requirements-ml.txt); stores weights/caches outside Git
 python ml/experiments/v6_programme/run_v66_dapt_10x.py --epochs 4
 python ml/experiments/v6_programme/run_v66_stacking_benchmark.py
 python ml/experiments/v6_programme/run_tfidf_vs_embedding_benchmark.py
+python ml/experiments/v6_programme/run_v68_multiseed_ensemble.py
 ```
 
 ### 5. Local Human Annotation Studio (`/annotate`) & Offline Tests
@@ -233,18 +238,19 @@ backend/
     static/                            # Dusk / Daylight interactive studio & SVG visualizations (zero JS build step)
   alembic/                             # Linear PostgreSQL migration history
   annotation_studio_ui/                # Local loopback human annotation workbench UI
-  tests/                               # 2,238 offline + 42 optional-ML unit, contract, benchmark, security & PII tests
+  tests/                               # 2,242 offline + 46 optional-ML unit, contract, benchmark, security & PII tests
   build_live_corpus_artifacts.py       # Reproducible 100%-real DAPT MLM + 4-arch benchmark + calibration + error analysis builder
 data/
   annotations/real_reddit_labeled_v1/  # Tracked 459 curated real anonymized Reddit comments across 200 threads (0 synthetic rows)
+  annotations/human_labeled_batches_v6_9/ # Incremental zero-PII human batches (+508 labeled across 291 threads -> 875 trainval, 9.51:1)
   annotations/v6_3_package..v6_5_package/ # Blind two-annotator Round-2 & +185 (6:1) human annotation packages
   live_corpus/                         # Production Studio pseudonymized Reddit corpus (corpus.json, v6.1.0, 365 threads)
   corpus_v6_3..corpus_v6_5/            # Expanded leak-free real research corpus (1,824 combined threads / 25,160 comments, 6:1 split)
 ml/
   artifacts/live_corpus/               # Precomputed v6.1 Studio predictions, NMF/BERTopic topics, 4-arch benchmarks & error analysis
-  artifacts/v6_3..v6_7_*/              # Tracked JSON summaries for V6.3–V6.7 CV, DAPT-10x, stacking & TF-IDF vs. Embedding benchmarks
+  artifacts/v6_3..v6_8_*/              # Tracked JSON summaries for V6.3–V6.8 CV, DAPT-10x, embeddings & multi-seed promotion
   evaluation/                          # Data-driven Error Analysis module & 7-check Pipeline Integrity Verifier
-  experiments/v6_programme/            # Reproducible V6.3–V6.7 experiment & ablation runners (zero binary weight commits)
+  experiments/v6_programme/            # Reproducible V6.3–V6.8 experiment & ablation runners (zero binary weight commits)
   linking/ & topics/bertopic/          # Multilingual-E5 Issue–Solution Mapper, 8-Signal Resolution Engine & v2 SHA-256 Embedding Cache
   models/                              # LogReg / ANN / TextCNN / XGBoost / BiGRU / Keras-MT / Embedding & Hybrid Gated MLP / MuRIL & XLM-R
 docs/

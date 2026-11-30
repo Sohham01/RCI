@@ -1,0 +1,247 @@
+{
+  "dataset_id": "rci-human-labeled-batches-v6.9",
+  "schema_version": "v6.9.1",
+  "synthetic_labels_generated": false,
+  "raw_reddit_ids_stored": false,
+  "personal_annotator_names_stored": false,
+  "total_unique_train_eligible_rows": 544,
+  "total_labeled_rows": 508,
+  "real_and_manual_labeled_rows": 483,
+  "illustrative_template_rows_included": 25,
+  "total_adjudication_rows": 36,
+  "total_unique_threads": 291,
+  "iaa_secondary_judgment_rows": 0,
+  "quarantined_overlap_rows": 105,
+  "quarantined_breakdown": {
+    "quarantined_v1_frozen_test": 37,
+    "quarantined_v1_trainval_duplicate": 36,
+    "quarantined_v65_test_pool": 32
+  },
+  "pii_redactions_applied": 2,
+  "subreddit_distribution": {
+    "CATpreparation": 65,
+    "IIMSambalpurUG": 377,
+    "IPMATtards": 42,
+    "MBAIndia": 14,
+    "ipmat": 7,
+    "jeemain": 3
+  },
+  "language_distribution": {
+    "en": 441,
+    "hi": 4,
+    "hi-en": 62,
+    "und": 1
+  },
+  "reviewer_distribution": {
+    "human_reviewer_01": 25,
+    "human_reviewer_02": 25,
+    "human_reviewer_03": 25,
+    "human_reviewer_04": 25,
+    "human_reviewer_05": 25,
+    "human_reviewer_06": 25,
+    "human_reviewer_07": 358
+  },
+  "leakage_verification": {
+    "v1_frozen_test_comment_overlap": 0,
+    "v1_frozen_test_thread_overlap": 0,
+    "v65_test_pool_thread_overlap": 0,
+    "real_reddit_labeled_v1_mutated": false
+  },
+  "progress_toward_6_1_supervised_target": {
+    "v1_trainval_comments": 367,
+    "v1_trainval_threads": 163,
+    "added_human_v69_comments": 508,
+    "added_human_v69_threads": 291,
+    "combined_trainval_comments": 875,
+    "combined_trainval_threads": 399,
+    "frozen_v1_test_comments": 92,
+    "frozen_v1_test_threads": 37,
+    "current_train_to_frozen_test_ratio": 9.5109,
+    "target_6_1_trainval_comments": 552,
+    "remaining_comments_to_6_1_target": 0
+  },
+  "validation_summary": {
+    "valid": true,
+    "ready_for_training": true,
+    "error_count": 0,
+    "errors": [],
+    "readiness_blockers": [],
+    "status_counts": {
+      "abstain": 21,
+      "labeled": 508,
+      "uncertain": 15
+    },
+    "abstain_reasons": {
+      "ambiguous_sarcasm": 5,
+      "insufficient_context": 8,
+      "missing_parent": 1,
+      "mixed_or_borderline": 2,
+      "off_topic_noise": 16,
+      "pii_risk": 4
+    },
+    "task_label_distributions": {
+      "sentiment": {
+        "negative": 115,
+        "neutral": 318,
+        "positive": 75
+      },
+      "emotion": {
+        "<empty_set>": 245,
+        "confidence": 31,
+        "curiosity": 147,
+        "frustration": 43,
+        "gratitude": 11,
+        "hope": 26,
+        "stress": 32
+      },
+      "issue": {
+        "<empty_set>": 270,
+        "academic_workload": 11,
+        "administrative_communication": 101,
+        "campus_infrastructure": 21,
+        "curriculum_teaching": 23,
+        "extracurriculars": 6,
+        "financial_concerns": 53,
+        "hostel_facilities": 9,
+        "placements": 31
+      },
+      "response": {
+        "advice": 65,
+        "agreement": 20,
+        "counterargument": 50,
+        "opinion": 270,
+        "personal_experience": 82,
+        "solution": 21
+      },
+      "solution": {
+        "not_solution": 487,
+        "solution": 21
+      }
+    }
+  },
+  "batch_provenance": [
+    {
+      "batch_id": "batch_001",
+      "source_filename_sha256": "330def8bbf651f0f43c6",
+      "rows_read": 25,
+      "added_train_pool_eligible": 25,
+      "added_labeled": 25,
+      "added_adjudication": 0,
+      "skipped_exact_duplicates": 0,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 0,
+      "quarantine_breakdown": {},
+      "formula_backfills_emotions": 6,
+      "formula_backfills_issues": 12,
+      "note_vs_picker_refinements": 0,
+      "matched_existing_corpus_comments": 0,
+      "matched_existing_corpus_posts": 0
+    },
+    {
+      "batch_id": "batch_002",
+      "source_filename_sha256": "9e8c97edcab9c032b270",
+      "rows_read": 25,
+      "added_train_pool_eligible": 25,
+      "added_labeled": 25,
+      "added_adjudication": 0,
+      "skipped_exact_duplicates": 0,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 0,
+      "quarantine_breakdown": {},
+      "formula_backfills_emotions": 0,
+      "formula_backfills_issues": 0,
+      "note_vs_picker_refinements": 0,
+      "matched_existing_corpus_comments": 0,
+      "matched_existing_corpus_posts": 0
+    },
+    {
+      "batch_id": "batch_003",
+      "source_filename_sha256": "d6d281c51bdd465f8fd6",
+      "rows_read": 25,
+      "added_train_pool_eligible": 25,
+      "added_labeled": 25,
+      "added_adjudication": 0,
+      "skipped_exact_duplicates": 0,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 0,
+      "quarantine_breakdown": {},
+      "formula_backfills_emotions": 0,
+      "formula_backfills_issues": 0,
+      "note_vs_picker_refinements": 0,
+      "matched_existing_corpus_comments": 0,
+      "matched_existing_corpus_posts": 0
+    },
+    {
+      "batch_id": "batch_004",
+      "source_filename_sha256": "a122a321e2b015b08f3c",
+      "rows_read": 25,
+      "added_train_pool_eligible": 25,
+      "added_labeled": 25,
+      "added_adjudication": 0,
+      "skipped_exact_duplicates": 0,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 0,
+      "quarantine_breakdown": {},
+      "formula_backfills_emotions": 0,
+      "formula_backfills_issues": 0,
+      "note_vs_picker_refinements": 4,
+      "matched_existing_corpus_comments": 0,
+      "matched_existing_corpus_posts": 0
+    },
+    {
+      "batch_id": "batch_005",
+      "source_filename_sha256": "3dccb9677cb7a57be7ea",
+      "rows_read": 25,
+      "added_train_pool_eligible": 25,
+      "added_labeled": 25,
+      "added_adjudication": 0,
+      "skipped_exact_duplicates": 0,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 0,
+      "quarantine_breakdown": {},
+      "formula_backfills_emotions": 0,
+      "formula_backfills_issues": 0,
+      "note_vs_picker_refinements": 0,
+      "matched_existing_corpus_comments": 0,
+      "matched_existing_corpus_posts": 0
+    },
+    {
+      "batch_id": "batch_006",
+      "source_filename_sha256": "71f5508fb304446d0b63",
+      "rows_read": 25,
+      "added_train_pool_eligible": 25,
+      "added_labeled": 25,
+      "added_adjudication": 0,
+      "skipped_exact_duplicates": 0,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 0,
+      "quarantine_breakdown": {},
+      "formula_backfills_emotions": 0,
+      "formula_backfills_issues": 0,
+      "note_vs_picker_refinements": 0,
+      "matched_existing_corpus_comments": 0,
+      "matched_existing_corpus_posts": 0
+    },
+    {
+      "batch_id": "batch_007",
+      "source_filename_sha256": "886fc69d377503984f60",
+      "rows_read": 500,
+      "added_train_pool_eligible": 394,
+      "added_labeled": 358,
+      "added_adjudication": 36,
+      "skipped_exact_duplicates": 1,
+      "iaa_secondary_judgments_logged": 0,
+      "quarantined_split_overlap": 105,
+      "quarantine_breakdown": {
+        "quarantined_v1_frozen_test": 37,
+        "quarantined_v1_trainval_duplicate": 36,
+        "quarantined_v65_test_pool": 32
+      },
+      "formula_backfills_emotions": 0,
+      "formula_backfills_issues": 0,
+      "note_vs_picker_refinements": 0,
+      "matched_existing_corpus_comments": 312,
+      "matched_existing_corpus_posts": 323
+    }
+  ]
+}

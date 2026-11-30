@@ -107,6 +107,11 @@ jobs:
               assert not re.search(r"https?://(?:www\.|old\.)?reddit\.com/r/", raw, re.I), f"reddit URL in {corpus_candidate}"
           assert not Path("data/demo_synthetic").exists()
           assert Path("data/annotations/real_reddit_labeled_v1/master_labeled_v1.csv").is_file()
+          v69_dir = Path("data/annotations/human_labeled_batches_v6_9")
+          if v69_dir.is_dir():
+              from backend.ingest_human_annotation_batches import verify_zero_pii_and_raw_ids
+              v69_violations = verify_zero_pii_and_raw_ids(v69_dir)
+              assert not v69_violations, f"V6.9 human batches PII/raw-ID violations: {v69_violations}"
 
           # Reject orphaned gitlinks (160000 mode without .gitmodules)
           tree = subprocess.check_output(["git", "ls-tree", "HEAD"], text=True)
@@ -178,6 +183,8 @@ jobs:
             backend/tests/test_corpus_v65_and_6_1_split.py \
             backend/tests/test_v66_dapt_and_gated_pooling.py \
             backend/tests/test_tfidf_vs_embedding_benchmark.py \
+            backend/tests/test_v68_multiseed_ensemble.py \
+            backend/tests/test_human_annotation_intake_v69.py \
             -v --junitxml=/tmp/ml-junit.xml
           python - <<'PY'
           import xml.etree.ElementTree as ET

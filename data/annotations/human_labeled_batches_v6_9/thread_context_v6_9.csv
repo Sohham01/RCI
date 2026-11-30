@@ -1,0 +1,678 @@
+document_id,post_id,comment_id,parent_comment_id,parent_context_status,parent_text,created_at,score,language,script,is_code_mixed,detected_languages,annotator_id,batch_id
+doc-cmt_01333,post_0138,cmt_01333,cmt_01330,available,9 july,2026-07-07T10:14:09Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01360,post_0142,cmt_01360,,top_level,,2026-07-08T06:34:17Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01369,post_0144,cmt_01369,cmt_01368,available,If I don't get mumbai,2026-07-09T14:38:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01370,post_0145,cmt_01370,,top_level,,2026-07-08T11:32:48Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01383,post_0145,cmt_01383,cmt_01382,available,No bro,2026-07-09T07:02:44Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_01385,post_0145,cmt_01385,cmt_01374,available,I am at wl 16 ews any chances to clear it ?,2026-07-10T09:36:39Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01386,post_0145,cmt_01386,,top_level,,2026-07-10T09:37:31Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01397,post_0146,cmt_01397,,top_level,,2026-07-09T06:16:08Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01407,post_0146,cmt_01407,,top_level,,2026-07-09T07:00:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01420,post_0147,cmt_01420,cmt_01418,available,mocking or asking me ?,2026-07-09T07:20:56Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01446,post_0147,cmt_01446,,top_level,,2026-07-09T13:23:41Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01453,post_0148,cmt_01453,,top_level,,2026-07-09T15:05:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01458,post_0150,cmt_01458,cmt_01456,available,Call them at <PHONE>,2026-07-09T10:38:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01468,post_0151,cmt_01468,,top_level,,2026-07-09T15:16:46Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01469,post_0151,cmt_01469,,top_level,,2026-07-09T19:20:34Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01496,post_0153,cmt_01496,cmt_01495,available,What's the last date to pay for this list?,2026-07-09T12:06:00Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01498,post_0153,cmt_01498,cmt_01497,available,How many rounds btw???,2026-07-09T12:15:05Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01512,post_0153,cmt_01512,cmt_01511,available,Last date to pay is 14th 5pm.so i guess list 3 will come on 15th.. For reference- last date to pay for this list was 8. And list came on 9..,2026-07-10T08:11:43Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01577,post_0156,cmt_01577,cmt_01575,available,Selected... but rejecting,2026-07-09T16:25:46Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01578,post_0156,cmt_01578,cmt_01575,available,Selected... but rejecting,2026-07-09T16:26:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01581,post_0156,cmt_01581,cmt_01576,available,"Bhai YA BS DEGREE HAI BSC NAHI DONO MA FARAK 
+HAI",2026-07-09T16:29:28Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01583,post_0157,cmt_01583,,top_level,,2026-07-09T16:48:46Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01590,post_0157,cmt_01590,cmt_01589,available,Congratulations bro,2026-07-09T17:40:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01600,post_0157,cmt_01600,,top_level,,2026-07-10T02:34:45Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01643,post_0158,cmt_01643,,top_level,,2026-07-10T13:06:48Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01647,post_0158,cmt_01647,cmt_01637,available,"Ohkay, wht type of questions were asked??",2026-07-10T14:45:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01673,post_0158,cmt_01673,,top_level,,2026-07-18T03:25:33Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_01686,post_0162,cmt_01686,,top_level,,2026-07-10T11:38:45Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01687,post_0162,cmt_01687,,top_level,,2026-07-10T18:02:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01713,post_0166,cmt_01713,cmt_01712,available,I'm the one who created it bro,2026-07-11T17:54:46Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01715,post_0166,cmt_01715,,top_level,,2026-07-11T18:41:23Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01730,post_0170,cmt_01730,cmt_01728,available,"Are companies coming for internships for this particular course? If yes, what stipend are they offering and what role?",2026-07-12T06:20:19Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_01758,post_0170,cmt_01758,,top_level,,2026-07-12T08:14:21Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01800,post_0170,cmt_01800,cmt_01798,available,"Need a group of 3 only for that , is college even in support of it ?",2026-07-12T16:58:17Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01804,post_0170,cmt_01804,cmt_01740,available,i am from dsai,2026-07-13T03:02:55Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01839,post_0171,cmt_01839,cmt_01838,available,NGO unpaid,2026-07-12T13:45:32Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01841,post_0171,cmt_01841,cmt_01840,available,I don’t think so any chances in first three years final year maybe .. if internship and placement is concern colleges in good cities serve better,2026-07-12T13:49:34Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_01847,post_0172,cmt_01847,cmt_hb_00530,available,"Bro, I know only one thing: college is your y-intercept 
+Honestly, I had a lot of expectations from the college curriculum and academics 
+
+But, I realised too early that college is important only when you are capable of taking every possible benefit out of it 
+
+So, it doesn't matter which particular course or college you are in, but it obviously matters what the college has to offer you 
+
+I am telling you the truth, only a chunk of people know that their college has such benefits
+
+I am a finance guy, and my college has a Bloomberg terminal that we can use anytime.
+If you ask me how many people use the terminal, fewer than 10, including MBA people.
+
+So, for me, I found this is an important thing my college is providing, which I would not be getting in any DU Colleges (except SSCBS & IDK, SRCC may be), which was also a reason I left DU 
+
+So, to be straightforward, the institute might not support you in some conditions, so you have to come forward and take action.
+
+That's it
+
+ (watch yesterday's video of Bhavesh Bhaiya)
+
+<URL>
+
+Maybe this will help you 
+
+If you have any specific doubt about the institute, feel free to dm me",2026-07-14T00:30:25Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01852,post_0173,cmt_01852,cmt_01851,available,I think there are no scholarships,2026-07-13T07:47:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01853,post_0173,cmt_01853,,top_level,,2026-07-13T07:48:42Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01856,post_0173,cmt_01856,cmt_01854,available,They are few merit base and need base scholarship which are applicable on 2nd year onward,2026-07-13T08:48:54Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01874,post_0173,cmt_01874,cmt_01871,available,I think mpp possible but dsai no chance 😭,2026-07-14T18:33:02Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01884,post_0175,cmt_01884,,top_level,,2026-07-13T06:27:38Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01897,post_0179,cmt_01897,,top_level,,2026-07-15T04:47:14Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01911,post_0182,cmt_01911,,top_level,,2026-07-15T08:46:43Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01919,post_0182,cmt_01919,cmt_01918,available,Bro mine 9,2026-07-17T05:06:22Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01958,post_0185,cmt_01958,cmt_01957,available,That is the offer acceptance fee for the second round. 23rd july is the last date for the provisional admission semester fee,2026-07-15T12:06:57Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01959,post_0185,cmt_01959,,top_level,,2026-07-15T13:08:02Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01960,post_0185,cmt_01960,,top_level,,2026-07-15T13:17:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_01985,post_0190,cmt_01985,,top_level,,2026-07-16T03:35:27Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02011,post_0191,cmt_02011,cmt_02010,available,Then he simply shouldn't join the course. Everyone had the opportunity to research the program before applying. Why is he now trying to convince everyone else to leave just because he wants to?,2026-07-16T08:02:59Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02020,post_0191,cmt_02020,cmt_02018,available,You also get an IIM TAG BROTHER,2026-07-16T08:11:46Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02024,post_0192,cmt_02024,,top_level,,2026-07-16T08:22:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02029,post_0193,cmt_02029,cmt_02028,available,What,2026-07-16T09:26:43Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02031,post_0193,cmt_02031,cmt_02027,available,They said none,2026-07-16T09:27:43Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02040,post_0193,cmt_02040,cmt_02037,available,I called her she said the same thing she said her domain didn’t receive any information yet tf does that even mean,2026-07-16T09:39:57Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02051,post_0193,cmt_02051,cmt_02050,available,Ye iim indore shillong nhi h 😭,2026-07-16T09:51:23Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02052,post_0194,cmt_02052,,top_level,,2026-07-16T10:09:06Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02053,post_0194,cmt_02053,cmt_02052,available,"bro it is in a jungle, only store is in your own campus",2026-07-16T10:10:25Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02079,post_0196,cmt_02079,,top_level,,2026-07-16T10:41:38Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02080,post_0196,cmt_02080,cmt_02079,available,I can’t thank you enough 🙂‍↕️,2026-07-16T10:42:12Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02086,post_0196,cmt_02086,,top_level,,2026-07-18T15:21:08Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02107,post_0197,cmt_02107,cmt_02091,available,Hai scholarship hume mail aati hai category scholarship hai,2026-08-04T10:26:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02120,post_0200,cmt_02120,cmt_02119,available,There will be a third list for sure be cuz lot of people will change their decision after Mumbai interview,2026-07-17T07:54:15Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02124,post_0201,cmt_02124,cmt_02123,available,"Scholarships are only for MBA students...
+All undergrads have to pay 26 lakh as set by the institute🙏🏻",2026-07-17T07:35:08Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02126,post_0201,cmt_02126,cmt_02125,available,I called at the office and they told they will provide merit based scholarship and need based from 2nd years onwards.,2026-07-17T08:47:40Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02138,post_0204,cmt_02138,,top_level,,2026-07-17T09:02:14Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02145,post_0205,cmt_02145,cmt_02144,available,"Do you remember the names of your panelists? Also, was your interview short and quite generic? After your introduction, did they mostly ask basic questions without any HR or course-related questions? It almost felt like they were just doing for the sake of it",2026-07-17T13:58:42Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02152,post_0206,cmt_02152,,top_level,,2026-07-17T14:33:29Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02155,post_0207,cmt_02155,,top_level,,2026-07-17T16:12:09Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02178,post_0210,cmt_02178,cmt_02177,available,Then The Registration Date is 23rd of July or 21st of August?,2026-07-18T10:33:35Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02181,post_0211,cmt_02181,,top_level,,2026-07-18T07:42:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02191,post_0212,cmt_02191,,top_level,,2026-07-18T12:58:52Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02194,post_0212,cmt_02194,,top_level,,2026-07-19T10:02:44Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02196,post_0213,cmt_02196,,top_level,,2026-07-18T14:08:40Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02210,post_0217,cmt_02210,cmt_02208,available,Some site glitch i think wait it will get resolved,2026-07-19T14:15:47Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02211,post_0217,cmt_02211,cmt_02207,available,Mtlb?,2026-07-19T14:16:05Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02219,post_0217,cmt_02219,cmt_02215,available,Pehle payment toh confirm hone de bhai meri nhi toh sochenge ye sala payment confirmation maangke refund bolra 🤣🤣 but dw ill try to ask,2026-07-19T15:40:32Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02230,post_0218,cmt_02230,,top_level,,2026-07-20T04:01:38Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02238,post_0219,cmt_02238,cmt_02234,available,Just kidding Bhai,2026-07-21T03:36:38Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02241,post_0220,cmt_02241,cmt_02240,available,Abhi tak nhi release huyi bhai,2026-07-20T06:56:05Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02250,post_0220,cmt_02250,cmt_02243,available,Bhai Main To w l 1 per hun kab tak aaegi list anxiety badhati ja rahi hai 💔🫄🏻,2026-07-20T08:07:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02262,post_0220,cmt_02262,cmt_02261,available,I got selected but i will leave the seat most probably,2026-07-21T03:44:05Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02276,post_0222,cmt_02276,,top_level,,2026-07-20T13:08:33Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02278,post_0222,cmt_02278,,top_level,,2026-07-20T14:30:24Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02280,post_0222,cmt_02280,cmt_02279,available,It's DSAI lololol,2026-07-20T17:23:00Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02286,post_0223,cmt_02286,,top_level,,2026-07-20T13:35:01Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02288,post_0223,cmt_02288,,top_level,,2026-07-20T14:23:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02311,post_0223,cmt_02311,cmt_02294,available,bro mine MPP nc-obc -14 around 90% chance can i assmume 100%??,2026-07-22T14:13:54Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02312,post_0223,cmt_02312,cmt_02311,available,"Really 90 ???
+Cause I also have 9th no
+Can I too assume the same?",2026-07-22T16:43:18Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02326,post_0226,cmt_02326,,top_level,,2026-07-22T01:23:43Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02328,post_0226,cmt_02328,cmt_02327,available,Source?,2026-07-22T03:56:08Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02350,post_0228,cmt_02350,cmt_02349,available,"I am withdrawing my application from IIM Sbp. Many esteemed engineers have advised me against pursuing a ""baby IIM"" with a 26 lakh fee
+
+If I receive an offer from IIM Mumbai, I will gladly accept it as its tier-1 institute. Otherwise, I will proceed with a btech CSE for safer side....My family and I will always carry the burden of this 26 lakhs loan in the back of our minds...
+
+I wish you all the best of luck..
+Signing off🤍",2026-07-22T10:07:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02365,post_0229,cmt_02365,,top_level,,2026-07-23T07:30:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02384,post_0231,cmt_02384,cmt_02382,available,"Yep , taking mumbai for sure , Sambalpur is not good",2026-07-22T12:16:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02391,post_0231,cmt_02391,cmt_02390,available,wow many many congrats!,2026-07-22T12:48:21Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02394,post_0231,cmt_02394,cmt_02392,available,Nit trichy cse,2026-07-22T13:07:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02421,post_0232,cmt_02421,cmt_02402,available,I can only see Vidhi in that and she is a senior ig,2026-07-25T00:31:42Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02430,post_0234,cmt_02430,,top_level,,2026-07-22T23:38:18Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02432,post_0236,cmt_02432,,top_level,,2026-07-23T05:59:38Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02435,post_0236,cmt_02435,cmt_02434,available,Blud i am the placecom😭,2026-07-23T06:17:31Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02441,post_0236,cmt_02441,cmt_02433,available,Lmao why u trynna move the waitlist like tht,2026-07-23T07:03:49Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02455,post_0236,cmt_02455,,top_level,,2026-07-24T15:50:45Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02458,post_0238,cmt_02458,,top_level,,2026-07-23T08:50:17Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02461,post_0238,cmt_02461,cmt_02459,available,Minimum 4 lists would be there,2026-07-23T17:56:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02487,post_0241,cmt_02487,cmt_02484,available,Gen male.,2026-07-23T10:52:31Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02488,post_0241,cmt_02488,cmt_02487,available,"i am at wiat list 57
+
+97.61",2026-07-23T10:54:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02490,post_0242,cmt_02490,,top_level,,2026-07-25T14:02:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02512,post_0247,cmt_02512,,top_level,,2026-07-24T02:17:40Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02516,post_0247,cmt_02516,,top_level,,2026-07-27T07:52:18Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02517,post_0248,cmt_02517,,top_level,,2026-07-24T06:23:06Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02518,post_0248,cmt_02518,,top_level,,2026-07-24T06:55:55Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02521,post_0248,cmt_02521,cmt_02517,available,You are waitlisted,2026-07-24T09:47:06Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02523,post_0248,cmt_02523,cmt_02522,available,Nhi bhi mai bhi waitlisted hu,2026-07-24T10:15:03Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02541,post_0251,cmt_02541,cmt_02540,available,Bro I am ews WL-59 any chance in DSAI?,2026-07-24T16:55:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02544,post_0251,cmt_02544,cmt_02543,available,Thts wht they sayy,2026-07-24T16:58:02Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02547,post_0251,cmt_02547,cmt_02546,available,Your percentiel?,2026-07-25T08:04:02Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02552,post_0251,cmt_02552,cmt_02550,available,96.7 and wl-59? I don't believe,2026-07-25T11:17:24Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02554,post_0252,cmt_02554,,top_level,,2026-07-24T16:09:26Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02556,post_0252,cmt_02556,,top_level,,2026-07-24T17:03:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02558,post_0252,cmt_02558,,top_level,,2026-07-24T18:10:29Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02568,post_0254,cmt_02568,,top_level,,2026-07-25T06:22:05Z,3,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02575,post_0255,cmt_02575,,top_level,,2026-07-25T06:30:31Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02578,post_0255,cmt_02578,,top_level,,2026-07-25T06:43:51Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02586,post_0257,cmt_02586,,top_level,,2026-07-25T08:21:25Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02588,post_0257,cmt_02588,,top_level,,2026-07-25T09:13:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02592,post_0258,cmt_02592,,top_level,,2026-07-25T14:36:20Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02595,post_0259,cmt_02595,,top_level,,2026-07-25T15:42:52Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02603,post_0261,cmt_02603,cmt_02602,available,NC\_OBC-14,2026-07-25T13:23:39Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02607,post_0262,cmt_02607,,top_level,,2026-07-25T13:34:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02609,post_0262,cmt_02609,cmt_02608,available,Whats your waiting list number,2026-07-25T13:50:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02618,post_0265,cmt_02618,,top_level,,2026-07-25T16:47:05Z,3,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02619,post_0265,cmt_02619,,top_level,,2026-07-25T16:52:06Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02622,post_0265,cmt_02622,cmt_02620,available,No seats are not full,2026-07-25T18:26:41Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02627,post_0266,cmt_02627,,top_level,,2026-07-26T09:33:54Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02642,post_0268,cmt_02642,,top_level,,2026-07-26T07:37:15Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02681,post_0274,cmt_02681,,top_level,,2026-07-27T05:25:45Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02684,post_0274,cmt_02684,cmt_02679,available,Like probably it’s been 10 min,2026-07-27T05:28:02Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02689,post_0274,cmt_02689,cmt_02688,available,They are not giving any satisfying information they are just telling that it will come today or tomorrow call on <PHONE> to get information,2026-07-27T05:36:34Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02705,post_0276,cmt_02705,,top_level,,2026-07-27T09:43:48Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02706,post_0276,cmt_02706,cmt_02705,available,Whats your waiting list?,2026-07-27T09:53:44Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02709,post_0276,cmt_02709,cmt_02708,available,I am thinking how much general waitlist movement will take place,2026-07-27T11:16:08Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02713,post_0277,cmt_02713,cmt_02712,available,How would we know that?,2026-07-27T12:58:42Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02721,post_0279,cmt_02721,,top_level,,2026-07-27T17:42:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02728,post_0280,cmt_02728,,top_level,,2026-07-27T18:48:28Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02730,post_0280,cmt_02730,,top_level,,2026-07-27T19:21:22Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02739,post_0282,cmt_02739,,top_level,,2026-07-28T06:03:25Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02749,post_0282,cmt_02749,cmt_02748,available,24,2026-07-28T17:37:41Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02750,post_0282,cmt_02750,cmt_02749,available,yeah so 46 is like impossible,2026-07-28T17:44:35Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02768,post_0285,cmt_02768,,top_level,,2026-07-29T02:21:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02786,post_0287,cmt_02786,,top_level,,2026-07-29T21:20:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02833,post_0292,cmt_02833,,top_level,,2026-07-30T13:23:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02876,post_0296,cmt_02876,cmt_02875,available,Call bhi nhi uthara,2026-07-31T09:58:50Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02877,post_0296,cmt_02877,cmt_02876,available,"Ha bhai, ig we shud just keep trying to call",2026-07-31T10:07:26Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02885,post_0298,cmt_02885,,top_level,,2026-07-31T12:54:54Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02889,post_0298,cmt_02889,cmt_02886,available,Dsai ki full seat hogyi,2026-07-31T13:30:44Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02892,post_0299,cmt_02892,cmt_02891,available,"They picked up my call, she said it won't come today.  It will come anytime, its under process. Keep checking the website she said.",2026-07-31T13:24:29Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02893,post_0299,cmt_02893,cmt_02892,available,I am so done with them vah log Har bar yahi kahate I don't know what's wrong with them Har bar yahi kahate Hain process mein Hai process mein hai bhai Aisa Kaisa process Indian institute of mismanagement,2026-07-31T13:25:29Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02896,post_0299,cmt_02896,,top_level,,2026-07-31T13:28:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02897,post_0299,cmt_02897,cmt_02895,available,I am at wl3 I also let my backup go. This shit is so not done.,2026-07-31T13:29:31Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02920,post_0300,cmt_02920,,top_level,,2026-07-31T13:23:49Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02925,post_0301,cmt_02925,,top_level,,2026-07-31T13:39:40Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02933,post_0301,cmt_02933,cmt_02932,available,Where can I DM you?,2026-07-31T14:36:51Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02935,post_0303,cmt_02935,,top_level,,2026-07-31T15:39:25Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_02980,post_0307,cmt_02980,,top_level,,2026-08-01T07:50:36Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02982,post_0307,cmt_02982,,top_level,,2026-08-01T08:08:12Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_02995,post_0307,cmt_02995,cmt_02990,available,I also got in🎉,2026-08-01T10:27:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03009,post_0309,cmt_03009,cmt_03008,available,mpp,2026-08-01T09:02:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03013,post_0309,cmt_03013,cmt_03012,available,Like right now?,2026-08-01T09:11:29Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_03018,post_0309,cmt_03018,cmt_03015,available,crazy i was wl 4,2026-08-01T10:05:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03023,post_0309,cmt_03023,cmt_03006,available,I was wl 12 obc not got any update,2026-08-04T11:17:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03029,post_0310,cmt_03029,,top_level,,2026-08-01T09:10:58Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03067,post_0314,cmt_03067,cmt_03066,available,U will get in dw i am in group some people leaving u will get,2026-08-01T10:28:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03068,post_0314,cmt_03068,cmt_03066,available,U will get in dw i am in group some people leaving u will get,2026-08-01T11:08:35Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03160,post_0321,cmt_03160,cmt_03159,available,At least they should tell where do we stand finally even when not selected,2026-08-03T11:34:06Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03162,post_0321,cmt_03162,,top_level,,2026-08-03T11:37:48Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03168,post_0321,cmt_03168,cmt_03167,available,"Wait mean ur obc , and rejected mmp ?? Right?
+But bro there's no movement believe me",2026-08-03T13:56:27Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03211,post_0323,cmt_03211,,top_level,,2026-08-04T04:16:35Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_03221,post_0324,cmt_03221,,top_level,,2026-08-04T15:58:27Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03222,post_0324,cmt_03222,cmt_03221,available,Why did they shut it down?,2026-08-04T16:16:25Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03225,post_0325,cmt_03225,cmt_03224,available,5th august for 1lakh fees and 11th aug for 1sem fees,2026-08-04T18:26:27Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03229,post_0326,cmt_03229,,top_level,,2026-08-05T02:14:17Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03237,post_0326,cmt_03237,cmt_03236,available,how much could the movement be?,2026-08-05T10:33:39Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03240,post_0326,cmt_03240,cmt_03239,available,why so,2026-08-05T10:41:18Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03241,post_0327,cmt_03241,,top_level,,2026-08-04T18:17:18Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03243,post_0327,cmt_03243,,top_level,,2026-08-04T23:40:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03250,post_0328,cmt_03250,,top_level,,2026-08-05T06:40:15Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03251,post_0328,cmt_03251,cmt_03249,available,was their any offer made in obc category for bsmpp,2026-08-05T06:56:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03262,post_0329,cmt_03262,cmt_03261,available,Mine is 20 too?,2026-08-05T12:05:44Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03263,post_0329,cmt_03263,cmt_03261,available,Mine is 20 too?,2026-08-05T12:27:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03295,post_0338,cmt_03295,,top_level,,2026-08-21T01:51:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03307,post_0338,cmt_03307,,top_level,,2026-08-21T03:59:12Z,3,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03308,post_0338,cmt_03308,cmt_03307,available,See u in campus bud,2026-08-21T04:02:37Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03321,post_0338,cmt_03321,,top_level,,2026-08-21T11:02:31Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03337,post_0342,cmt_03337,cmt_03332,available,"pay the fee, bring the original documents and do all the tests u can within the time u have left, come to campus and submit an undertaking form that u will submit the rest later",2026-08-22T04:19:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03347,post_0344,cmt_03347,,top_level,,2026-08-23T03:50:11Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03357,post_0346,cmt_03357,,top_level,,2026-08-25T11:03:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_03358,post_0346,cmt_03358,,top_level,,2026-08-28T11:27:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00140,post_hb_0085,cmt_hb_00140,,top_level,,2025-12-06T02:22:30Z,1,hi,latin,false,hi,human_reviewer_01,batch_001
+doc-cmt_hb_00141,post_hb_0086,cmt_hb_00141,,top_level,,2025-12-23T21:22:31Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00142,post_hb_0087,cmt_hb_00142,,top_level,,2026-01-02T16:54:42Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00143,post_hb_0088,cmt_hb_00143,,top_level,,2025-12-03T07:01:52Z,2,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00144,post_hb_0089,cmt_hb_00144,,top_level,,2025-12-04T13:08:35Z,1,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00145,post_hb_0090,cmt_hb_00145,,top_level,,2025-12-07T06:48:44Z,2,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00146,post_hb_0091,cmt_hb_00146,,top_level,,2025-12-14T15:49:46Z,1,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00147,post_hb_0092,cmt_hb_00147,,top_level,,2025-12-17T07:35:16Z,1,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00148,post_hb_0093,cmt_hb_00148,,top_level,,2025-12-15T08:43:20Z,2,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00149,post_hb_0094,cmt_hb_00149,,top_level,,2025-12-15T18:05:09Z,24,und,latin,false,und,human_reviewer_01,batch_001
+doc-cmt_hb_00150,post_hb_0095,cmt_hb_00150,,top_level,,2025-12-18T19:26:22Z,3,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00151,post_hb_0096,cmt_hb_00151,,top_level,,2025-12-19T08:40:25Z,2,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00152,post_hb_0097,cmt_hb_00152,,top_level,,2025-12-22T17:43:22Z,3,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00153,post_hb_0098,cmt_hb_00153,,top_level,,2025-12-24T05:16:42Z,6,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00154,post_hb_0099,cmt_hb_00154,,top_level,,2025-12-26T16:30:46Z,2,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00155,post_hb_0100,cmt_hb_00155,,top_level,,2025-12-27T07:02:00Z,143,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00156,post_hb_0101,cmt_hb_00156,,top_level,,2025-12-31T06:55:18Z,1,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00157,post_hb_0102,cmt_hb_00157,,top_level,,2026-01-03T17:33:47Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00158,post_hb_0103,cmt_hb_00158,,top_level,,2026-01-02T14:57:02Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00159,post_hb_0104,cmt_hb_00159,,top_level,,2025-12-31T14:54:20Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00160,post_hb_0105,cmt_hb_00160,,top_level,,2025-12-31T11:32:18Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00161,post_hb_0106,cmt_hb_00161,,top_level,,2025-12-27T10:44:00Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00162,post_hb_0107,cmt_hb_00162,,top_level,,2025-12-24T12:13:33Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00163,post_hb_0108,cmt_hb_00163,,top_level,,2025-12-22T13:08:28Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00164,post_hb_0109,cmt_hb_00164,,top_level,,2025-12-22T16:27:34Z,0,en,latin,false,en,human_reviewer_01,batch_001
+doc-cmt_hb_00165,post_hb_0110,cmt_hb_00165,,top_level,,2025-12-06T08:28:17Z,6,hi-en,latin,true,hi|en,human_reviewer_02,batch_002
+doc-cmt_hb_00166,post_hb_0111,cmt_hb_00166,cmt_hb_00190,available,Quite a downfall. It is expensive too.,2025-12-15T07:58:12Z,1,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00167,post_hb_0112,cmt_hb_00167,,top_level,,2025-12-20T12:10:37Z,17,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00168,post_hb_0113,cmt_hb_00168,cmt_hb_00191,available,"GEM then None of the OLD IIMs, NEM/NEF then most of the OLD IIMs",2025-12-23T05:32:25Z,1,hi-en,latin,true,hi|en,human_reviewer_02,batch_002
+doc-cmt_hb_00169,post_hb_0114,cmt_hb_00169,,top_level,,2025-12-24T10:44:27Z,6,hi,latin,false,hi,human_reviewer_02,batch_002
+doc-cmt_hb_00170,post_hb_0115,cmt_hb_00170,,top_level,,2025-12-25T03:43:03Z,1,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00171,post_hb_0116,cmt_hb_00171,cmt_hb_00192,available,"Interviews are random. Focus on the academics and knowledge about current ongoing events around the world. If you don't have much as an achievement, pick one or two hobbies which you are even slightly interested about and gather as much as knowledge about those. It will be sufficient. Most profile and transcript you see are like top 1% percent profile. You don't need to be in it. Just be good in the aspect you can control. It will be more then sufficient to crack few interviews. Remember interviewer are not looking for exceptional profile. They are more focussed on the candidate attitude and approach. 
+
+
+Also  if possible as an advice, be cutoff of from reddit and other such platform for next 3 months. You are going to see a lot of negativity and base less comment here in upcoming days. Its unconsciously effects you negatively",2025-12-26T20:06:36Z,1,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00172,post_hb_0117,cmt_hb_00172,,top_level,,2025-12-29T17:16:00Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00173,post_hb_0118,cmt_hb_00173,cmt_hb_00193,available,Bro I m from bcom too which coaching classes did u take and help in for quants as commerce background,2025-12-30T17:15:38Z,2,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00174,post_hb_0119,cmt_hb_00174,,top_level,,2025-12-30T10:05:04Z,1,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00175,post_hb_0120,cmt_hb_00175,,top_level,,2026-01-04T19:41:33Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00176,post_hb_0121,cmt_hb_00176,,top_level,,2025-12-25T15:19:17Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00177,post_hb_0122,cmt_hb_00177,,top_level,,2026-01-05T07:20:12Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00178,post_hb_0123,cmt_hb_00178,,top_level,,2026-01-02T16:41:34Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00179,post_hb_0124,cmt_hb_00179,,top_level,,2025-12-29T07:11:19Z,2,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00180,post_hb_0125,cmt_hb_00180,,top_level,,2026-01-03T09:20:01Z,0,hi-en,latin,true,hi|en,human_reviewer_02,batch_002
+doc-cmt_hb_00181,post_hb_0126,cmt_hb_00181,,top_level,,2026-01-03T17:00:24Z,0,hi-en,latin,true,hi|en,human_reviewer_02,batch_002
+doc-cmt_hb_00182,post_hb_0127,cmt_hb_00182,,top_level,,2025-12-30T21:00:33Z,0,hi-en,latin,true,hi|en,human_reviewer_02,batch_002
+doc-cmt_hb_00183,post_hb_0128,cmt_hb_00183,,top_level,,2025-12-31T14:55:44Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00184,post_hb_0129,cmt_hb_00184,,top_level,,2025-12-29T19:57:33Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00185,post_hb_0130,cmt_hb_00185,,top_level,,2025-12-28T10:42:47Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00186,post_hb_0131,cmt_hb_00186,,top_level,,2025-12-26T12:48:53Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00187,post_hb_0132,cmt_hb_00187,,top_level,,2025-12-29T06:47:05Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00188,post_hb_0133,cmt_hb_00188,,top_level,,2025-12-25T15:08:03Z,0,en,latin,false,en,human_reviewer_02,batch_002
+doc-cmt_hb_00189,post_hb_0134,cmt_hb_00189,cmt_hb_00194,available,MBA me campus life ke liye kaun jata hai bhai?,2025-12-13T14:53:55Z,7,hi-en,latin,true,hi|en,human_reviewer_02,batch_002
+doc-cmt_hb_00195,post_hb_0135,cmt_hb_00195,cmt_hb_00220,available,"Goddamn, the cope is hard. I don't think Biology has the same applicability in business as math does. It's about what's relevant and what's not. You chose to do biology on your own volition, stop trying to indulge in paltry one-upmanship xD",2025-12-02T05:52:14Z,1,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00196,post_hb_0136,cmt_hb_00196,cmt_hb_00221,available,"I wanna pursue mba as a backup for my UPSC CSE attempts (just after graduation), is it a good option?",2025-12-01T07:25:02Z,1,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00197,post_hb_0137,cmt_hb_00197,cmt_hb_00222,available,"nope, they increased it, 95%ile total with 75%ile sectionals",2025-12-04T15:52:03Z,1,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00198,post_hb_0138,cmt_hb_00198,cmt_hb_00223,available,Category? Quant is tough though,2025-12-05T11:37:04Z,1,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00199,post_hb_0139,cmt_hb_00199,cmt_hb_00224,available,is it possible at this overall percentile?,2025-12-05T17:17:05Z,2,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00200,post_hb_0140,cmt_hb_00200,cmt_hb_00225,available,Bhai phir toh your mistake. Not that tough to get a 7,2025-12-08T17:12:59Z,1,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00201,post_hb_0141,cmt_hb_00201,cmt_hb_00226,available,"Even LKI are possible if you are an SC GEM. Only your profile can tell me that. You have got great acads. My students, from Old NITs, who have just passed out of L converted L at 87-88 with good GDPI prep.",2025-12-18T04:34:52Z,2,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00202,post_hb_0142,cmt_hb_00202,cmt_hb_00227,available,"Marks in 10th, 12th and UG please? Also did roles in student societies in UG actually matter? Also any certifications you have like CFA, ACCA, any ca level passed etc?",2025-12-16T16:49:17Z,9,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00203,post_hb_0143,cmt_hb_00203,cmt_hb_00228,available,Samjhta hun. Lekin mere sawal ka koi jawab hai apke paas ? 😭,2025-12-20T17:05:47Z,2,hi-en,latin,true,hi|en,human_reviewer_03,batch_003
+doc-cmt_hb_00204,post_hb_0144,cmt_hb_00204,cmt_hb_00229,available,How should I justify gap year if I just did CAT prep during that time and don't have work experience.,2025-12-21T10:03:37Z,10,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00205,post_hb_0145,cmt_hb_00205,,top_level,,2025-12-22T10:45:20Z,74,hi,latin,false,hi,human_reviewer_03,batch_003
+doc-cmt_hb_00206,post_hb_0146,cmt_hb_00206,cmt_hb_00230,available,IIM ahmedabad night watchman clear,2025-12-24T13:51:30Z,64,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00207,post_hb_0147,cmt_hb_00207,cmt_hb_00231,available,Can you share the link please?,2025-12-25T08:17:40Z,2,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00208,post_hb_0148,cmt_hb_00208,cmt_hb_00232,available,"Not possible, you need full marks in wat pi to convert those iims and forget about rohtak and trichy. Obc ne 88% last year, no converts last year 886 profile with some workex. Got only 7 out 20 in interview and 4 out of 5 in wat.",2025-12-25T05:19:33Z,1,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00209,post_hb_0149,cmt_hb_00209,cmt_hb_00233,available,Isn’t it that they will evaluate your profile first and then select you for the PI? Or only registration is enough to be considered for the process?,2025-12-26T11:39:58Z,4,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00210,post_hb_0150,cmt_hb_00210,,top_level,,2025-12-26T15:02:43Z,19,hi,latin,false,hi,human_reviewer_03,batch_003
+doc-cmt_hb_00211,post_hb_0151,cmt_hb_00211,,top_level,,2025-12-27T09:34:36Z,41,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00212,post_hb_0152,cmt_hb_00212,,top_level,,2025-12-28T07:44:27Z,8,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00213,post_hb_0153,cmt_hb_00213,cmt_hb_00234,available,best of luck bhai🤝. pakka ho jaega in one of these. fms you've got a great shot. don't fumble that.,2025-12-28T19:21:37Z,2,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00214,post_hb_0154,cmt_hb_00214,cmt_hb_00235,available,IIM M’s SM course has only 50 seats. They’re very rigorous in selecting the SM cohort and afaik they choose candidates who’ve worked in an MNC. Don’t bank on converting it,2025-12-29T14:00:00Z,3,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00215,post_hb_0155,cmt_hb_00215,,top_level,,2025-12-31T09:35:33Z,2,hi-en,latin,true,hi|en,human_reviewer_03,batch_003
+doc-cmt_hb_00216,post_hb_0156,cmt_hb_00216,cmt_hb_00236,available,"Hello!
+I personally struggle a lot with QA and MCQ section of IPMat, how did you improve your QA and what would you recommend? :)",2026-01-05T20:38:02Z,0,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00217,post_hb_0157,cmt_hb_00217,cmt_hb_00237,available,the date has been announced? what about jipmat?,2025-10-08T08:37:59Z,0,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00218,post_hb_0158,cmt_hb_00218,cmt_hb_00238,available,IIM INDORE having a mumbai campus is just hilarious to me,2025-12-31T07:33:45Z,0,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00219,post_hb_0159,cmt_hb_00219,cmt_hb_00239,available,Just 1 month? I doubt that,2025-12-27T17:29:17Z,0,en,latin,false,en,human_reviewer_03,batch_003
+doc-cmt_hb_00240,post_hb_0160,cmt_hb_00240,,top_level,,2025-12-28T05:34:02Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00241,post_hb_0160,cmt_hb_00241,,top_level,,2025-12-28T05:35:51Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00242,post_hb_0161,cmt_hb_00242,,top_level,,2025-12-19T15:18:15Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00243,post_hb_0161,cmt_hb_00243,cmt_hb_00265,available,"Generally 99.3 pe sirf IIM Nagpur convert hota hai GEM, Best wishes",2025-12-19T16:43:19Z,1,hi-en,latin,true,hi|en,human_reviewer_04,batch_004
+doc-cmt_hb_00244,post_hb_0161,cmt_hb_00244,,top_level,,2025-12-19T16:46:22Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00245,post_hb_0161,cmt_hb_00245,cmt_hb_00266,available,"iift 99.5 ke niche gem ke liye nahi hoga... jo log downvote kr rhe hai , samaj jayenge may me",2025-12-19T17:40:08Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00246,post_hb_0161,cmt_hb_00246,cmt_hb_00267,available,generally bola hai bhai,2025-12-19T18:01:11Z,1,hi-en,latin,true,hi|en,human_reviewer_04,batch_004
+doc-cmt_hb_00247,post_hb_0161,cmt_hb_00247,,top_level,,2025-12-20T03:53:15Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00248,post_hb_0162,cmt_hb_00248,,top_level,,2025-12-11T08:42:06Z,1,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00249,post_hb_0162,cmt_hb_00249,cmt_hb_00268,available,Yes. But which one would be easier to prepare?,2025-12-11T11:51:29Z,2,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00250,post_hb_0163,cmt_hb_00250,cmt_hb_00269,available,fixed it.,2025-12-29T09:36:43Z,2,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00251,post_hb_0164,cmt_hb_00251,,top_level,,2026-01-05T07:18:24Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00252,post_hb_0164,cmt_hb_00252,cmt_hb_00270,available,What abt those who suck at both(me)?,2026-01-05T07:27:52Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00253,post_hb_0165,cmt_hb_00253,,top_level,,2025-12-27T13:23:57Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00254,post_hb_0165,cmt_hb_00254,cmt_hb_00271,available,"ion understand why u all want to know fuck ass shit  like this 😭 like bro will the social life thing in any way be a deal breaker for you ? 
+
+
+ps: i am genuinely asking…i genuinely want to know",2025-12-27T03:05:47Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00255,post_hb_0165,cmt_hb_00255,cmt_hb_00271,available,"ion understand why u all want to know fuck ass shit  like this 😭 like bro will the social life thing in any way be a deal breaker for you ? 
+
+
+ps: i am genuinely asking…i genuinely want to know",2025-12-26T23:35:05Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00256,post_hb_0166,cmt_hb_00256,cmt_hb_00272,available,What's NBFA,2025-12-26T15:44:28Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00257,post_hb_0167,cmt_hb_00257,,top_level,,2025-12-29T07:19:04Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00258,post_hb_0167,cmt_hb_00258,cmt_hb_00273,available,"will I be able to manage the math-heavy course ?
+
+
+
+
+On what parameters would you like us to gauge this? We know nothing about you. Board exam marks do not determine if you'll be smoking/drinking all day in the campus. If you put in the effort, you'll pass.",2025-12-29T14:08:45Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00259,post_hb_0167,cmt_hb_00259,cmt_hb_00274,available,"The best thing you'll learn is the art of figuring things out. 
+
+
+We've had courses where no fixed syllabus existed. It would revolve around classroom discussions and our understanding of the subject by reading contemporary research papers. 
+
+
+Those are the ones that increase your cognitive capacity and your ability to embrace ambiguity. That helps you critically think and bring about synthesis in points. 
+
+
+Plus, you'll always have your peer group for help. I've been taught till 4am in the morning, I've taught till 4am in the morning.
+
+
+Don't expect IPM to be a fun and easy ride. It is academically gruelling and it really isn't for the faint-hearted.",2025-12-29T14:15:15Z,0,hi-en,latin,true,hi|en,human_reviewer_04,batch_004
+doc-cmt_hb_00260,post_hb_0168,cmt_hb_00260,cmt_hb_00275,available,"You're just overthinking consequences, stop doing that. Just let life happen. There are so many things like scholarships and you get discount on the fees too (cuz u said lower middle class).....also there's no better option than IPMAT, you'll do bcom/btech and settle on 25k salary per month which has no rise in future. While getting the IIM tag, within a year or a two u can fetch ur loans and even the salaries hava rise, also there are so many factors, u get a good peers group, u get connections, a platform to be showcased on and so many other things.",2025-12-23T09:02:05Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00261,post_hb_0168,cmt_hb_00261,cmt_hb_00276,available,"Dude, people manage families off of 50k household monthly income total. You'll be 23 when you graduate with no real obligations, just roti,kapda,makan. Also salaries don't stay the same all your life. Average ho to ipmat to vaise hi clear nhi hoga, if you're amongst your peers you must be an equal, don't fall for the whole imposter syndrome. This is you trying to sabotage your preparation because your monkey brain doesn't want to do the hard thing and study hard, so it's convincing you it isn't worth it anyways, when it clearly is, go and find any iim indore alumni whos not living a life of dignity at least.
+Stop the crying, go do the thing you need to.",2025-12-25T06:36:49Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00262,post_hb_0168,cmt_hb_00262,cmt_hb_00277,available,Bhaiya I've always been an average student and I don't even know if I could handle the pressure of studying at an IIM.... Yes the repayment starts 1 year after I get a job but that too doesn't make any difference.... I'll still have to pay 40 lakhs of principal and 10-20 lakhs of interest that too only if I pay it back in 5-6 years.... 1.5-1.8 lakh per month ki salary me jab 1 lakh to emi me hi jaega fir rent aur baki bazaar kharche kaise manage krunga? What if I don't like the job I'm doing? Job quit bhi ni kr skta na bcz I have to pay the EMIs ...... This was my main concern regarding doing an MBA from a tier 2 college...... I know that I'll gain the IIM tag and the peer group and all that but I don't know if I'll be able to utilise the best out of it,2025-12-25T06:36:36Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00263,post_hb_0168,cmt_hb_00263,cmt_hb_00262,available,Where did you get the 1 lakh EMI figure? Go through the loan calculator.,2025-12-25T08:28:29Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00264,post_hb_0168,cmt_hb_00264,cmt_hb_00278,available,"How much do you expect to earn yearly:
+
+
+Year 1 = 20 LPA (as mentioned in your earlier message)
+
+Year 2 = ?
+
+Year 3 = ?
+
+Year 4 = ?
+
+Year 5 = ?
+
+Year 6 = ?
+
+Year 7 = ?
+
+Year 8 = ?
+
+Year 9 = ?
+
+Year 10 = ?
+
+
+Can you explain what progression you think one could have potentially if they work well?
+
+
+You need not start with 1 lakh monthly payments in the present, simple. Have multiple income streams. Live a frugal life before your marriage. I see people spending 70k in an apartment in Mumbai, I also see people opting for PGs for the first 1-2 years for 20k until they get a very good switch.
+
+
+I've seen people hit 40 lakhs by year 3-5.",2025-12-25T09:00:28Z,0,en,latin,false,en,human_reviewer_04,batch_004
+doc-cmt_hb_00279,post_hb_0169,cmt_hb_00279,,top_level,,2026-10-01T10:00:00Z,2,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00280,post_hb_0169,cmt_hb_00280,,top_level,,2026-10-01T11:00:00Z,3,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00281,post_hb_0169,cmt_hb_00281,,top_level,,2026-10-02T12:00:00Z,4,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00282,post_hb_0170,cmt_hb_00282,,top_level,,2026-10-02T13:00:00Z,5,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00283,post_hb_0170,cmt_hb_00283,,top_level,,2026-10-03T14:00:00Z,6,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00284,post_hb_0170,cmt_hb_00284,,top_level,,2026-10-03T15:00:00Z,7,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00285,post_hb_0171,cmt_hb_00285,,top_level,,2026-10-04T16:00:00Z,8,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00286,post_hb_0171,cmt_hb_00286,,top_level,,2026-10-04T17:00:00Z,9,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00287,post_hb_0171,cmt_hb_00287,,top_level,,2026-10-05T18:00:00Z,10,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00288,post_hb_0172,cmt_hb_00288,,top_level,,2026-10-05T09:00:00Z,11,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00289,post_hb_0172,cmt_hb_00289,,top_level,,2026-10-06T10:00:00Z,12,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00290,post_hb_0172,cmt_hb_00290,,top_level,,2026-10-06T11:00:00Z,13,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00291,post_hb_0173,cmt_hb_00291,,top_level,,2026-10-07T12:00:00Z,14,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00292,post_hb_0173,cmt_hb_00292,,top_level,,2026-10-07T13:00:00Z,15,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00293,post_hb_0173,cmt_hb_00293,,top_level,,2026-10-08T14:00:00Z,16,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00294,post_hb_0174,cmt_hb_00294,,top_level,,2026-10-08T15:00:00Z,17,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00295,post_hb_0174,cmt_hb_00295,,top_level,,2026-10-09T16:00:00Z,18,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00296,post_hb_0174,cmt_hb_00296,,top_level,,2026-10-09T17:00:00Z,19,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00297,post_hb_0175,cmt_hb_00297,,top_level,,2026-10-10T18:00:00Z,20,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00298,post_hb_0175,cmt_hb_00298,,top_level,,2026-10-10T09:00:00Z,21,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00299,post_hb_0175,cmt_hb_00299,,top_level,,2026-10-11T10:00:00Z,22,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00300,post_hb_0176,cmt_hb_00300,,top_level,,2026-10-11T11:00:00Z,23,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00301,post_hb_0176,cmt_hb_00301,,top_level,,2026-10-12T12:00:00Z,1,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00302,post_hb_0176,cmt_hb_00302,,top_level,,2026-10-12T13:00:00Z,2,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00303,post_hb_0176,cmt_hb_00303,cmt_hb_00304,available,Finance internships are unavailable at these campuses.,2026-10-13T14:00:00Z,3,en,latin,false,en,human_reviewer_05,batch_005
+doc-cmt_hb_00305,post_hb_0177,cmt_hb_00305,cmt_hb_00330,available,I am conflicted on wheather I can get in or not,2026-08-17T14:43:00Z,,en,latin,true,en,human_reviewer_06,batch_006
+doc-cmt_hb_00306,post_hb_0178,cmt_hb_00306,cmt_hb_00331,top_level,I wangt to pursue and start from first year itself,2026-08-29T06:58:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00307,post_hb_0179,cmt_hb_00307,cmt_hb_00332,available,the course is very expensive for a normal bs degree that’s not even normalized in india,2026-08-25T23:04:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00308,post_hb_0180,cmt_hb_00308,cmt_hb_00333,available,is it liveable or the fees provies for a luxurious living,2026-06-15T12:45:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00309,post_hb_0181,cmt_hb_00309,cmt_hb_00334,available,the seniors situation doesn’t seem too good,2026-09-02T02:06:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00310,post_hb_0182,cmt_hb_00310,cmt_hb_00335,available,apprently there was a big fight,2026-08-10T06:57:00Z,,en,latin,true,en,human_reviewer_06,batch_006
+doc-cmt_hb_00311,post_hb_0183,cmt_hb_00311,cmt_hb_00336,top_level,,2026-08-19T05:32:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00312,post_hb_0184,cmt_hb_00312,cmt_hb_00337,available,and will ug students be given a pass from cat,2026-06-13T08:31:00Z,,hi-en,latin,true,hi|en,human_reviewer_06,batch_006
+doc-cmt_hb_00313,post_hb_0270,cmt_hb_00313,cmt_hb_00338,top_level,,2026-07-10T20:18:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00314,post_hb_0185,cmt_hb_00314,cmt_hb_00339,available,that’s so bad,2026-08-19T17:28:00Z,,en,latin,true,en,human_reviewer_06,batch_006
+doc-cmt_hb_00315,post_hb_0186,cmt_hb_00315,cmt_hb_00340,available,I am single and ready to mingle,2026-09-16T14:45:00Z,,en,latin,true,en,human_reviewer_06,batch_006
+doc-cmt_hb_00316,post_hb_0187,cmt_hb_00316,cmt_hb_00341,available,I have been accepted into both,2026-07-22T15:53:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00317,post_hb_0188,cmt_hb_00317,cmt_hb_00342,available,Most colleges do this what about iims?,2026-09-01T11:15:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00318,post_hb_0189,cmt_hb_00318,cmt_hb_00343,available,I have heard of some incidences,2026-07-14T05:21:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00319,post_hb_0190,cmt_hb_00319,cmt_hb_00344,available,when will the merit lists come out,2026-08-12T23:32:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00320,post_hb_0191,cmt_hb_00320,cmt_hb_00345,top_level,,2026-08-20T00:44:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00321,post_hb_0192,cmt_hb_00321,cmt_hb_00346,available,sooo inaccessible,2026-06-22T11:36:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00322,post_hb_0193,cmt_hb_00322,cmt_hb_00347,top_level,,2026-09-21T06:20:00Z,,hi-en,latin,true,hi|en,human_reviewer_06,batch_006
+doc-cmt_hb_00323,post_hb_0194,cmt_hb_00323,cmt_hb_00348,top_level,,2026-07-10T04:53:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00324,post_hb_0195,cmt_hb_00324,cmt_hb_00349,available,I am confused as this course is not in india,2026-07-30T02:26:00Z,,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00325,post_hb_0196,cmt_hb_00325,cmt_hb_00350,top_level,I am new and have no idea what to do,2026-07-11T04:00:00Z,7,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00326,post_hb_0197,cmt_hb_00326,cmt_hb_00351,top_level,,2026-09-20T08:03:00Z,11,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00327,post_hb_0198,cmt_hb_00327,cmt_hb_00352,top_level,both seem good and have a lot of scope,2026-07-19T09:53:00Z,4,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00328,post_hb_0199,cmt_hb_00328,cmt_hb_00353,top_level,this is such a hassle as I like to study at night.,2026-07-07T23:55:00Z,16,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00329,post_hb_0200,cmt_hb_00329,cmt_hb_00354,top_level,I wanna get placed at microsoft,2026-09-23T06:53:00Z,9,en,latin,false,en,human_reviewer_06,batch_006
+doc-cmt_hb_00355,post_hb_0201,cmt_hb_00355,cmt_hb_00543,available,full,2025-08-25T13:37:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00356,post_hb_0271,cmt_hb_00356,cmt_hb_00544,available,What refund? 1000 rupees was for the application fee,2025-08-28T03:27:39Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00357,post_hb_0271,cmt_hb_00357,cmt_hb_00356,available,10000 rupees for waitlist .,2025-08-30T11:11:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00358,post_hb_0202,cmt_hb_00358,cmt_hb_00545,available,"The full cost of the B.S. The Data Science & AI program at IIM Sambalpur costs about ₹25 lakhs for four years. This includes all of the major costs, like tuition, food, housing, sports, the gym, and books.  
+  
+The cutoff changes every year, but based on what I've seen, students in the EWS category usually get in with an 85% or higher (though official data hasn't been released yet).  
+  
+It's still early days for placements because this is one of IIM Sambalpur's newer programs. But the Data Science & AI program is supported by some of the best professors from IIM, as well as professors from Carnegie Mellon, IIT Roorkee, IIT Bhubaneswar, Harvard, and many other well-known schools. To be honest, the quality of the faculty is very good.  
+We also get a lot of mentoring sessions from people in our field. A lot of people in our group have made strong connections because professionals from Google, Microsoft, OpenAI, Amazon, TCS, and Accenture have worked with us. These conversations really help us learn about the business and what skills are needed. We just hope that placements go well in the next few years.  
+  
+Our clubs are also very busy, especially the tech clubs. In the first month of the program, we've already won about five hackathons. The clubs are working hard to find internships and plan events on campus.  
+  
+Honestly, one of the best things about college is campus life. There's a lot going on here. We have an open-air theatre where people can watch cricket, F1, and football games and hold events. A lot of students are into sports or cultural activities, and the atmosphere is very welcoming and lively. The professors are easy to talk to and helpful, and the B.S. in Management and Public Policy students, who are our peers, are also very involved in cultural events.  
+  
+The food in the mess is surprisingly good. (its good because its centralized not typically mess that in inside the hostel rooms) The hostel rooms are great. They have air conditioning, shoe racks, tables, and clean interiors. Trust me, air conditioning is a must in Sambalpur as its very hot sometimes and you may have to wear bussiness formals for an entire day sometimes
+
+for scholarships and all i asked some of my friends they said like they do have many scholarships for SC ST OBC EWS at IIM sambalpus",2025-10-30T17:56:08Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00359,post_hb_0202,cmt_hb_00359,cmt_hb_00545,available,"The full cost of the B.S. The Data Science & AI program at IIM Sambalpur costs about ₹25 lakhs for four years. This includes all of the major costs, like tuition, food, housing, sports, the gym, and books.  
+  
+The cutoff changes every year, but based on what I've seen, students in the EWS category usually get in with an 85% or higher (though official data hasn't been released yet).  
+  
+It's still early days for placements because this is one of IIM Sambalpur's newer programs. But the Data Science & AI program is supported by some of the best professors from IIM, as well as professors from Carnegie Mellon, IIT Roorkee, IIT Bhubaneswar, Harvard, and many other well-known schools. To be honest, the quality of the faculty is very good.  
+We also get a lot of mentoring sessions from people in our field. A lot of people in our group have made strong connections because professionals from Google, Microsoft, OpenAI, Amazon, TCS, and Accenture have worked with us. These conversations really help us learn about the business and what skills are needed. We just hope that placements go well in the next few years.  
+  
+Our clubs are also very busy, especially the tech clubs. In the first month of the program, we've already won about five hackathons. The clubs are working hard to find internships and plan events on campus.  
+  
+Honestly, one of the best things about college is campus life. There's a lot going on here. We have an open-air theatre where people can watch cricket, F1, and football games and hold events. A lot of students are into sports or cultural activities, and the atmosphere is very welcoming and lively. The professors are easy to talk to and helpful, and the B.S. in Management and Public Policy students, who are our peers, are also very involved in cultural events.  
+  
+The food in the mess is surprisingly good. (its good because its centralized not typically mess that in inside the hostel rooms) The hostel rooms are great. They have air conditioning, shoe racks, tables, and clean interiors. Trust me, air conditioning is a must in Sambalpur as its very hot sometimes and you may have to wear bussiness formals for an entire day sometimes
+
+for scholarships and all i asked some of my friends they said like they do have many scholarships for SC ST OBC EWS at IIM sambalpus",2025-10-30T17:56:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00360,post_hb_0203,cmt_hb_00360,,top_level,,2026-01-29T20:01:27Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00361,post_hb_0203,cmt_hb_00361,cmt_hb_00546,available,97%ile !!! Damn i heard that was the  highest they have admitted and not the cutoff,2026-02-01T20:24:55Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00362,post_hb_0204,cmt_hb_00362,,top_level,,2026-02-11T08:32:11Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00363,post_hb_0204,cmt_hb_00363,cmt_hb_00362,available,can you explain this in detail?,2026-02-11T09:55:27Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00364,post_hb_0204,cmt_hb_00364,cmt_hb_00363,available,There is no update regarding when the stage 2 pi calls will be out for admissions. If you have any information than please do share. Many have followed with administration but there is no proper response,2026-02-11T13:45:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00366,post_hb_0206,cmt_hb_00366,cmt_hb_00547,available,Should I apply for the program is it worth it ?,2026-03-17T11:10:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00367,post_hb_0207,cmt_hb_00367,,top_level,,2026-04-16T08:41:16Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00368,post_hb_0208,cmt_hb_00368,,top_level,,2026-04-17T12:39:39Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00369,post_hb_0208,cmt_hb_00369,cmt_hb_00368,available,Bro how can you campare iiit delhi with iim sambalpur,2026-04-17T12:52:03Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00370,post_hb_0209,cmt_hb_00370,cmt_hb_00548,available,Expect more than 90 percentile,2026-04-24T07:57:27Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00371,post_hb_0208,cmt_hb_00371,,top_level,,2026-05-02T10:36:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00372,post_hb_0210,cmt_hb_00372,,top_level,,2026-05-02T19:07:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00373,post_hb_0211,cmt_hb_00373,cmt_hb_00549,available,May be not clear mentioned,2026-05-05T18:04:52Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00374,post_hb_0212,cmt_hb_00374,,top_level,,2026-05-11T11:22:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00375,post_hb_0213,cmt_hb_00375,,top_level,,2026-05-12T16:42:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00376,post_hb_0214,cmt_hb_00376,cmt_hb_00550,available,expected cuttoff of what?,2026-05-13T10:03:38Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00377,post_hb_0214,cmt_hb_00377,cmt_hb_00376,available,"Bs data science in sambalpur?
+This sub is about that",2026-05-13T10:04:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00378,post_hb_0214,cmt_hb_00378,,top_level,,2026-05-14T03:35:52Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00379,post_hb_0214,cmt_hb_00379,cmt_hb_00551,available,How to perform well in interview,2026-05-14T04:13:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00380,post_hb_0272,cmt_hb_00380,cmt_hb_00552,available,Yes,2026-05-14T06:23:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00381,post_hb_0215,cmt_hb_00381,cmt_hb_00553,available,"Its the first time that they are taking through IPMAT, so can't say. U might have to wait for a while but maybe you can get it in the later rounds. Don't rely on this college in counselling completely as the score is less.",2026-05-15T08:36:54Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00382,post_hb_0215,cmt_hb_00382,cmt_hb_00554,available,"I think Shillong u can try, cause its cutoffs were quite low last time. It gives a lot of weightage to the interview. So u might have a chance their",2026-05-15T15:00:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00383,post_hb_0216,cmt_hb_00383,cmt_hb_00555,available,like one would have to give both the online and offline interviews or like is it in a stage like stage 1 online then stage 2 offline and all,2026-05-15T18:00:44Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00384,post_hb_0217,cmt_hb_00384,,top_level,,2026-05-16T05:44:01Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00385,post_hb_0218,cmt_hb_00385,,top_level,,2026-05-16T05:46:43Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00386,post_hb_0219,cmt_hb_00386,cmt_hb_00556,available,Easy,2026-05-16T06:48:35Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00388,post_hb_0220,cmt_hb_00388,cmt_hb_00558,available,I bet u do,2026-05-16T12:48:12Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00389,post_hb_0220,cmt_hb_00389,cmt_hb_00559,available,Thank you ! Also is apply at 150 score worth it ?,2026-05-16T13:15:35Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00391,post_hb_0219,cmt_hb_00391,cmt_hb_00560,available,"Hey,, I got 36 38 87 what are my chances?? I ve got 85 in 10th and 75 in 12th. General Male.",2026-05-16T14:49:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00392,post_hb_0219,cmt_hb_00392,cmt_hb_00386,available,Is that so? What if i have less in qa? Like him will a score of 12 4 96 work 🥀🙏,2026-05-16T14:52:25Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00393,post_hb_0221,cmt_hb_00393,,top_level,,2026-05-16T14:58:32Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00394,post_hb_0222,cmt_hb_00394,cmt_hb_00561,available,"There’s no state quota, As they are taking IPMAT scores for the first time no one can actually predict the Actual cutoff don’t fall for bs predictions",2026-05-16T17:32:40Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00395,post_hb_0221,cmt_hb_00395,cmt_hb_00562,available,I plan to get into consulting or product management dyt it’s possible w this curriculum,2026-05-16T19:41:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00396,post_hb_0223,cmt_hb_00396,cmt_hb_00563,available,"do ug peoples live in this campus and if yes then can we get personal room 
+
+if no then  where do you stay is it a hostel or a pg",2026-05-19T04:49:53Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00397,post_hb_0223,cmt_hb_00397,cmt_hb_00564,available,personal room,2026-05-19T07:02:49Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00398,post_hb_0222,cmt_hb_00398,cmt_hb_00394,available,are cuet colleges (apart from srcc and cbs) better than this programme,2026-05-19T11:22:25Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00399,post_hb_0273,cmt_hb_00399,,top_level,,2026-05-22T10:46:42Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00402,post_hb_0225,cmt_hb_00402,cmt_hb_00567,available,brother u from cbse?  look at top of your marksheet it says certificate cum marksheet  in some board certifiate and marksheets are diffrent in cbse same thats why,2026-05-24T03:54:00Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00403,post_hb_0226,cmt_hb_00403,cmt_hb_00568,available,"Damn, what about merit-based?",2026-05-25T21:15:04Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00404,post_hb_0227,cmt_hb_00404,cmt_hb_00569,available,"ah thanks tho, but as far as i know we werent given a separate roll no for ipmat indore so it might be the same as app no",2026-05-28T06:16:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00405,post_hb_0273,cmt_hb_00405,cmt_hb_00570,available,Fr? Everyone said no chances for me😭💔,2026-05-28T06:59:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00406,post_hb_0228,cmt_hb_00406,cmt_hb_00571,available,thanks aur koi update hai and i have 123 in ipmat ews male whats my chances 88% in 10 and 83% in 12 my chances,2026-06-03T10:54:35Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00407,post_hb_0229,cmt_hb_00407,cmt_hb_00572,available,Yeahh two days ago,2026-06-04T08:31:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00408,post_hb_0229,cmt_hb_00408,cmt_hb_00573,available,Already a student (25-29),2026-06-04T14:05:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00409,post_hb_0229,cmt_hb_00409,,top_level,,2026-06-04T15:35:13Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00410,post_hb_0229,cmt_hb_00410,cmt_hb_00574,available,How is the bs management and public policy programme there? Is it worth it? Hows the college life and crowd ?,2026-06-06T09:17:11Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00411,post_hb_0230,cmt_hb_00411,,top_level,,2026-06-06T11:23:45Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00412,post_hb_0230,cmt_hb_00412,cmt_hb_00575,available,From where all have u got d call,2026-06-06T11:47:11Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00413,post_hb_0231,cmt_hb_00413,,top_level,,2026-06-07T07:20:52Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00414,post_hb_0232,cmt_hb_00414,cmt_hb_00576,available,"Wtff !!! Is that the reason why they are saying they will announce the pi calls on 3 rd week of June !!!!   
+This is directly increasing the competition idiots !!! Absolutely",2026-06-08T08:36:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00415,post_hb_0232,cmt_hb_00415,cmt_hb_00414,available,"I think they will increase it again till they get a satisfactory number, maybe till 15june just like iim mumbai. I bet interviews will be delayed also.",2026-06-08T09:13:43Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00416,post_hb_0232,cmt_hb_00416,cmt_hb_00577,available,Wtf. Where did u get this?,2026-06-08T09:50:55Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00417,post_hb_0232,cmt_hb_00417,cmt_hb_00578,available,If seats are empty I think general people could take their seats,2026-06-08T18:46:06Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00418,post_hb_0274,cmt_hb_00418,cmt_hb_00579,available,Cutoff for general jee mains,2026-06-09T09:27:13Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00419,post_hb_0274,cmt_hb_00419,cmt_hb_00580,available,"Definitely yes , we have a seperate committee for internships and placements 
+
+The 2025-2029 batch achieved 100 percent internship for first year , which is a good record",2026-06-09T09:28:08Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00420,post_hb_0275,cmt_hb_00420,cmt_hb_00581,available,"Has integrated mba or not?  
+What are your plans after doing bsc from there?",2026-06-09T10:45:07Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00421,post_hb_0274,cmt_hb_00421,,top_level,,2026-06-09T11:19:00Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00422,post_hb_0275,cmt_hb_00422,cmt_hb_00582,available,"1) We will have classes from 10.00 and then the end depends on the day as we have visiting faculties , but mostly we have classes till 2.00 we will eat lunch and then you can do whatever you want
+
+Mostly I will come to room and take rest else library and study till 6.00 after that I will go to sports till 9.00pm ... And then have  dinner , take a walk around the campus till 11.00 pm after that I will come back to hostel and sleep 
+
+2) we have a seperate committee for placement and internship itself , right now we don't have any placement records but , our committee have achieved a 100 percent internship record, like all the 176 students have done their internship in the first year , So yeah you will get a good support from college 
+
+3) I think a location of the college could have been better , it is an industrial location , but I feel it could have been in some metero city , I think the management is improving a lot , like they are supporting the students a lot 
+
+4) Absolutely yes , when you are confused about you intrests , like myself I didn't know where should I go , either tech or management, so at that time this program helped me a lot through this program , you can have your future in marketing, tech , management, research and so on ... Yeah a lot of options 
+
+And also ... Data Science with management knowledge is a very good combo",2026-06-09T11:25:33Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00423,post_hb_0233,cmt_hb_00423,,top_level,,2026-06-09T14:53:25Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00427,post_hb_0234,cmt_hb_00427,cmt_hb_00426,available,<URL>,2026-06-10T04:32:18Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00428,post_hb_0234,cmt_hb_00428,cmt_hb_00584,available,Can’t predict depends on prof they can ask anything,2026-06-10T04:41:46Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00429,post_hb_0235,cmt_hb_00429,,top_level,,2026-06-10T14:12:07Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00430,post_hb_0235,cmt_hb_00430,cmt_hb_00429,available,Bhai ye PI aayega kab bc,2026-06-10T15:55:13Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00432,post_hb_0274,cmt_hb_00432,,top_level,,2026-06-11T02:26:56Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00434,post_hb_0233,cmt_hb_00434,cmt_hb_00586,available,"1. 93.7%ile OBC-NCL ang chance??
+2. What did they asked you in the Interview itself and how long was it?
+2. Do you think the 25-27-L fee on this course is justified??
+3. I know there are not any placement stats yet, but what do you guys and your peers and professors your estimate batch placement stats would be??",2026-06-11T06:09:51Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00435,post_hb_0236,cmt_hb_00435,,top_level,,2026-06-11T12:23:57Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00438,post_hb_0238,cmt_hb_00438,cmt_hb_00588,available,LOOKS LIKE I STILL HAVE HOPE 😭,2026-06-14T06:33:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00439,post_hb_0237,cmt_hb_00439,,top_level,,2026-06-14T13:37:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00440,post_hb_0237,cmt_hb_00440,,top_level,,2026-06-14T13:39:08Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00441,post_hb_0237,cmt_hb_00441,cmt_hb_00589,available,"Did you actually get a pi call?When?
+ What was your jee mains score and category?",2026-06-16T07:29:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00442,post_hb_0209,cmt_hb_00442,cmt_hb_00590,available,u got the pi call?,2026-06-18T08:06:04Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00443,post_hb_0209,cmt_hb_00443,cmt_hb_00442,available,Mail Toh aayi hai Aaj iim Sambalpur ki,2026-06-18T08:07:13Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00444,post_hb_0209,cmt_hb_00444,cmt_hb_00591,available,Kitni percentile thi?,2026-06-18T08:11:48Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00445,post_hb_0238,cmt_hb_00445,cmt_hb_00592,available,Tf is going on man . Did anyone get a mail regarding their pi. I only got the one regarding the date of 27-30. Ps- the mod is not allowing to post . I feel something is fishy,2026-06-22T08:14:17Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00446,post_hb_0275,cmt_hb_00446,cmt_hb_00593,available,I too received pi call email thanks,2026-06-22T08:40:35Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00447,post_hb_0238,cmt_hb_00447,,top_level,,2026-06-22T16:43:30Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00449,post_hb_0239,cmt_hb_00449,cmt_hb_00595,available,Obc ncl,2026-06-27T08:40:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00450,post_hb_0239,cmt_hb_00450,,top_level,,2026-06-27T08:57:39Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00451,post_hb_0276,cmt_hb_00451,,top_level,,2026-06-27T09:14:59Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00452,post_hb_0276,cmt_hb_00452,,top_level,,2026-06-27T09:24:58Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00453,post_hb_0276,cmt_hb_00453,cmt_hb_00596,available,"they asked about AI and stuff examples of generative Ai and the recent controversy between Nvidia and deepsek AI like wtf xD
+
+then what is machine learing and diff btw ML and AI Then questions related to hobbies",2026-06-27T10:58:59Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00455,post_hb_0239,cmt_hb_00455,,top_level,,2026-06-27T19:51:42Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00456,post_hb_0239,cmt_hb_00456,cmt_hb_00598,available,That's okay dude. Even my spoken english is not that great. Just hope for the best now as anything is possible. It depends largely on your percentile and category as well.,2026-06-28T04:20:48Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00457,post_hb_0241,cmt_hb_00457,cmt_hb_00599,available,Bhai mera interview to ch** gaya 4-5 minutes tk he chala bas,2026-06-28T06:28:05Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00458,post_hb_0242,cmt_hb_00458,,top_level,,2026-06-28T13:17:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00459,post_hb_0243,cmt_hb_00459,,top_level,,2026-06-28T20:37:21Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00460,post_hb_0241,cmt_hb_00460,cmt_hb_00600,available,Same🥲,2026-06-29T07:43:07Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00461,post_hb_0241,cmt_hb_00461,,top_level,,2026-06-29T10:11:42Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00462,post_hb_0244,cmt_hb_00462,cmt_hb_00601,available,"**1. Results/Final Offer:** Since the interviews conclude on June 30th, you can expect the final merit list/offers to be released within 1 to 2 weeks (mostly by **early to mid-July**). Keep an eye on your registered email and the official portal.
+
+**2.1 Seat Acceptance Window:** Typically, IIMs give around **5 to 7 days** from the date of the offer letter to accept it and deposit the seat confirmation fee (₹1,000,000).
+
+**2.2 Refund Policy:** Yes, refunds are applicable as per the official statutory guidelines (like UGC/MoE). If you cancel before the official registration/commencement date or the last date of admission specified by the institute, you usually get a full refund minus a small processing charge (around ₹1,000). The exact deadline will be mentioned in your provisional offer letter.
+
+**3. Laptop:** Yes, a laptop is mandatory right from **Day 1**.
+
+**4. Uniform/Suits:** Yes, you will need both sets of suits from **Day 1** for formal events, orientations, and guest lectures.
+
+**5. Coding:** Unlike traditional B Tech programs where core coding might start later, here coding and foundational computing classes will start right from **Semester 1**.""",2026-06-29T19:23:02Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00463,post_hb_0244,cmt_hb_00463,,top_level,,2026-06-29T22:02:36Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00464,post_hb_0244,cmt_hb_00464,cmt_hb_00602,available,join discord,2026-06-30T02:44:09Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00465,post_hb_0245,cmt_hb_00465,,top_level,,2026-06-30T12:31:49Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00466,post_hb_0245,cmt_hb_00466,,top_level,,2026-06-30T12:35:33Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00467,post_hb_0245,cmt_hb_00467,cmt_hb_00466,available,For me it was 10-12 mins... Depends on the person honestly they can end in 5 mins as well,2026-06-30T12:50:23Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00468,post_hb_0245,cmt_hb_00468,cmt_hb_00603,available,"I had Panel 5 for the IIM Sambalpur interview, and it felt surprisingly short (around 6–7 minutes). They asked my introduction, a few basic GK questions (NTA full form, NEP, Finance/Commerce/Education/Home Ministers), two simple math questions (150% of 50, ₹100 with 9% inflation), and my biggest achievement. I answered everything, but they didn’t ask any follow-up or personal questions, so I felt they didn’t really try to know me.  
+I also noticed almost everyone in my slot got only about 6–7 minutes.  
+Is this normal? Has anyone else had a similar experience?",2026-07-01T14:32:39Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00469,post_hb_0246,cmt_hb_00469,cmt_hb_00604,available,but idk what to do after chemical engineering,2026-07-01T15:28:22Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00470,post_hb_0246,cmt_hb_00470,cmt_hb_00605,available,"95% tech job and none of government job accept BS degree (my seniors statement)
+
+<URL>",2026-07-01T15:38:50Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00471,post_hb_0246,cmt_hb_00471,cmt_hb_00606,available,Bro if I do bs then I can't do job in 95% tech companies in India?,2026-07-01T16:05:35Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00472,post_hb_0277,cmt_hb_00472,,top_level,,2026-07-02T04:10:11Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00473,post_hb_0277,cmt_hb_00473,,top_level,,2026-07-02T08:10:37Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00474,post_hb_0244,cmt_hb_00474,cmt_hb_00607,available,"2.83L is exactly the course FEE as mentioned in the fee structure so
+Course Fee = Tution Fee???
+If that so then where is the hostel fee???",2026-07-02T09:41:33Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00475,post_hb_0247,cmt_hb_00475,cmt_hb_00608,available,Yes,2026-07-02T10:28:35Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00476,post_hb_0247,cmt_hb_00476,cmt_hb_00609,available,So the result will be out this week right ?? Like within this weekend ??,2026-07-02T10:35:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00477,post_hb_0247,cmt_hb_00477,cmt_hb_00610,available,"Idk i called them an hour ago, they said july first week and when i called again now they are saying you will get to know",2026-07-02T10:53:54Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00478,post_hb_0248,cmt_hb_00478,cmt_hb_00611,available,naah last year it went till 100ish wl no. only iirc,2026-07-03T06:34:52Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00479,post_hb_0249,cmt_hb_00479,,top_level,,2026-07-03T07:00:23Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00480,post_hb_0248,cmt_hb_00480,,top_level,,2026-07-03T07:17:11Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00481,post_hb_0250,cmt_hb_00481,,top_level,,2026-07-03T07:26:18Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00482,post_hb_0250,cmt_hb_00482,cmt_hb_00612,available,Should we create a whatsapp grp for those who are thinking to join ?,2026-07-03T08:02:33Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00483,post_hb_0249,cmt_hb_00483,,top_level,,2026-07-03T08:04:09Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00484,post_hb_0251,cmt_hb_00484,cmt_hb_00613,available,Wl should move enough ig,2026-07-03T08:19:40Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00485,post_hb_0252,cmt_hb_00485,cmt_hb_00614,available,Surely there will be,2026-07-03T08:31:23Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00486,post_hb_0253,cmt_hb_00486,,top_level,,2026-07-03T09:08:53Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00487,post_hb_0254,cmt_hb_00487,cmt_hb_00615,available,do you genuinely want to join this program only or also looking forward to any other institute,2026-07-03T10:32:26Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00488,post_hb_0254,cmt_hb_00488,cmt_hb_00487,available,I applied for iit mandi imba and hoping to get something better in josaa or csab  . Tbh I not that sure whether to join this but since it's an iim I think it be good . What do you think ?,2026-07-03T12:18:57Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00489,post_hb_0250,cmt_hb_00489,cmt_hb_00616,available,👍good luck,2026-07-03T13:24:24Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00490,post_hb_0255,cmt_hb_00490,cmt_hb_00617,available,8 is the last date,2026-07-03T13:29:44Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00491,post_hb_0254,cmt_hb_00491,,top_level,,2026-07-03T13:38:52Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00492,post_hb_0256,cmt_hb_00492,cmt_hb_00618,available,I am asking if I get admission and pay the offer acceptance fee then what time will it take to get the refund amount.,2026-07-03T14:58:15Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00493,post_hb_0257,cmt_hb_00493,,top_level,,2026-07-03T15:15:03Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00494,post_hb_0248,cmt_hb_00494,,top_level,,2026-07-03T16:27:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00495,post_hb_0257,cmt_hb_00495,cmt_hb_00493,available,"Why are u guys so into this college and program 😭😭
+
+I mean I received the admission letter but so stressed to choose or not as it is so expensive, is there any knowledge I am being kept hidden from 😭",2026-07-03T16:36:26Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00499,post_hb_0257,cmt_hb_00499,cmt_hb_00619,available,How do u check dude i can't see when I login? That means I'm not waitlisted?,2026-07-03T18:12:05Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00500,post_hb_0240,cmt_hb_00500,,top_level,,2026-07-03T19:41:23Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00503,post_hb_0260,cmt_hb_00503,cmt_hb_00620,available,Mera  to wating list 19 sc category aya hai mujhe to seat chiye,2026-07-04T09:16:55Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00504,post_hb_0275,cmt_hb_00504,cmt_hb_00621,available,"What are the sports facilities for this batch
+
+and, is there fest organised for this program",2026-07-04T10:18:10Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00505,post_hb_0260,cmt_hb_00505,cmt_hb_00622,available,SC category mei fee waiver kese milta hai pata hai ?,2026-07-04T12:47:31Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00506,post_hb_0261,cmt_hb_00506,,top_level,,2026-07-05T05:09:53Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00507,post_hb_0261,cmt_hb_00507,cmt_hb_00623,available,Easy,2026-07-05T06:55:08Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00508,post_hb_0262,cmt_hb_00508,cmt_hb_00624,available,"Bro, today i mail to iim sambalpur they said there are no central scheme scolorhsip for undergraduate program, even for sc students there are scolorhsip based on performance on nbfa
+
+<URL>",2026-07-05T07:10:48Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00509,post_hb_0261,cmt_hb_00509,cmt_hb_00507,available,Easy mean will get shortlisted in next round ??,2026-07-05T07:23:00Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00510,post_hb_0261,cmt_hb_00510,cmt_hb_00625,available,For OBC or general category ??,2026-07-05T07:23:23Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00511,post_hb_0262,cmt_hb_00511,cmt_hb_00626,available,"Not want to hurt you bro just a advise if your income is below 3.5 lpa then u should look for other options as well and then do pg taking the loan
+As then u would have a loan of atleast 50 to 60 lakh if you took it for ug also and it would not be worth it . After all it's yours choice only I just wanted to share my opinion 
+Thankyou wish u all the best",2026-07-05T09:53:53Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00512,post_hb_0262,cmt_hb_00512,cmt_hb_00511,available,"I'm waiting for other results, might get IIM-BG, am waitlisted at IIMK at 47, waiting for Rohtak",2026-07-05T09:54:28Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00513,post_hb_0260,cmt_hb_00513,cmt_hb_00627,available,Same WL 21 SC category,2026-07-05T11:47:01Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00514,post_hb_0263,cmt_hb_00514,,top_level,,2026-07-05T15:32:37Z,5,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00516,post_hb_0260,cmt_hb_00516,cmt_hb_00628,available,i have also received asmission for dsai sc category,2026-07-05T15:46:07Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00517,post_hb_0263,cmt_hb_00517,,top_level,,2026-07-05T15:46:57Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00518,post_hb_0264,cmt_hb_00518,cmt_hb_00629,available,"Bad 👎 
+U will accept?",2026-07-05T15:54:01Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00519,post_hb_0263,cmt_hb_00519,cmt_hb_00630,available,Yup i am just sad,2026-07-05T16:50:41Z,2,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00520,post_hb_0262,cmt_hb_00520,cmt_hb_00631,available,"There is no scholarship for bs program for any category, they confirmed it",2026-07-05T19:35:05Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00521,post_hb_0265,cmt_hb_00521,,top_level,,2026-07-06T06:12:05Z,0,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00522,post_hb_0250,cmt_hb_00522,,top_level,,2026-07-06T09:57:31Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00523,post_hb_0266,cmt_hb_00523,cmt_hb_00632,available,95.1 obc ncL male,2026-07-06T17:52:23Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00524,post_hb_0266,cmt_hb_00524,,top_level,,2026-07-06T18:46:05Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00525,post_hb_0265,cmt_hb_00525,cmt_hb_00521,available,im 11obc and even im doubting my chance,2026-07-07T07:55:12Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00526,post_hb_0264,cmt_hb_00526,cmt_hb_00633,available,waitlisted at 17 got 110,2026-07-07T08:06:19Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00527,post_hb_0266,cmt_hb_00527,cmt_hb_00634,available,From 10th,2026-07-07T08:08:18Z,1,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00528,post_hb_0266,cmt_hb_00528,cmt_hb_00635,available,Did your interview went so bad??,2026-07-07T16:39:32Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00529,post_hb_0253,cmt_hb_00529,,top_level,,2026-07-08T12:26:11Z,1,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00530,post_0172,cmt_hb_00530,,top_level,,2026-07-13T07:33:07Z,0,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00532,post_0250,cmt_hb_00532,,top_level,,2026-07-24T13:05:21Z,2,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00533,post_hb_0267,cmt_hb_00533,cmt_hb_00639,available,"Toh mein kyu jaa rha hu fir?   
+<GIF>",2026-07-30T14:34:39Z,0,hi-en,latin,true,hi|en,human_reviewer_07,batch_007
+doc-cmt_hb_00539,post_hb_0269,cmt_hb_00539,,top_level,,2026-08-01T17:56:07Z,3,en,latin,false,en,human_reviewer_07,batch_007
+doc-cmt_hb_00541,post_hb_0278,cmt_hb_00541,,top_level,,2026-08-21T07:28:20Z,1,en,latin,false,en,human_reviewer_07,batch_007
