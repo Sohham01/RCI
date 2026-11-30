@@ -73,3 +73,40 @@ def test_test_v2_xlsx_keeps_template_validation_and_roundtrips() -> None:
     parsed = read_annotation_xlsx(xlsx)
     assert [r["document_id"] for r in parsed] == [r["document_id"] for r in _rows()]
     assert all(not r.get("sentiment") and not r.get("response_type") for r in parsed)
+
+
+def _copy_workbook_with_extra_string(src: Path, dst: Path, extra: str) -> None:
+    """Copy ``src`` to ``dst`` with ``extra`` written into an inline-string cell of the first sheet."""
+    cell = f'<row r="9999"><c r="A9999" t="inlineStr"><is><t>{extra}</t></is></c></row></sheetData>'
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename == "xl/worksheets/sheet1.xml":
+                assert b"</sheetData>" in data
+                data = data.replace(b"</sheetData>", cell.encode("utf-8"), 1)
+            zout.writestr(item, data)
+
+
+def test_pii_verifier_scans_workbook_contents_instead_of_skipping(tmp_path: Path) -> None:
+    clean = tmp_path / "clean"
+    clean.mkdir()
+    _copy_workbook_with_extra_string(PKG / "test_v2_blind_25.xlsx", clean / "sheet.xlsx", "all good here")
+    assert verify_zero_pii_and_raw_ids(clean) == []
+
+    # A handle or an email hidden in a workbook cell must be caught, not ignored.
+    leaky = tmp_path / "leaky"
+    leaky.mkdir()
+    handle = "u" + "/" + "example_handle_42"
+    email = "someone" + "@" + "example.org"
+    _copy_workbook_with_extra_string(PKG / "test_v2_blind_25.xlsx", leaky / "sheet.xlsx", f"ping {handle} or {email}")
+    found = verify_zero_pii_and_raw_ids(leaky)
+    assert "sheet.xlsx:reddit_user_handle_found" in found
+    assert "sheet.xlsx:email_found" in found
+
+
+def test_pii_verifier_flags_opaque_binaries(tmp_path: Path) -> None:
+    (tmp_path / "blob.bin").write_bytes(b"PK\x03\x04\xc7\xff\x00binary")
+    assert verify_zero_pii_and_raw_ids(tmp_path) == ["blob.bin:unscannable_binary_file"]
+    (tmp_path / "blob.bin").unlink()
+    (tmp_path / "broken.xlsx").write_bytes(b"not a zip at all")
+    assert verify_zero_pii_and_raw_ids(tmp_path) == ["broken.xlsx:unreadable_workbook:BadZipFile"]
