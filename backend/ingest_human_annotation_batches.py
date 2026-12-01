@@ -1111,14 +1111,65 @@ def ingest_batches(
     return manifest
 
 
+_XLSX_SCAN_SUFFIXES = (".xlsx", ".xlsm")
+
+
+def _xlsx_text_for_pii_scan(path: Path) -> str:
+    """Return every string stored in an ``.xlsx`` workbook for the PII scan.
+
+    A workbook is a ZIP of XML parts, so reading it as UTF-8 text fails. This
+    walks every XML/relationship part (shared strings, inline cell strings,
+    formulas, data-validation lists and prompts, comments, sheet names,
+    hyperlink targets and document properties such as author fields) and
+    collects element text plus attribute values, so nothing a human could read
+    in Excel escapes the regex checks below.
+    """
+    chunks: List[str] = []
+    with zipfile.ZipFile(path, "r") as zf:
+        for name in sorted(zf.namelist()):
+            if not name.lower().endswith((".xml", ".rels", ".vml")):
+                continue
+            root = ET.fromstring(zf.read(name))
+            for el in root.iter():
+                chunks.extend(value for value in el.attrib.values() if value)
+                if el.text and el.text.strip():
+                    chunks.append(el.text)
+                if el.tail and el.tail.strip():
+                    chunks.append(el.tail)
+    return "\n".join(chunks)
+
+
 def verify_zero_pii_and_raw_ids(out_dir: Path = DEFAULT_OUT_DIR) -> List[str]:
-    """Scan all tracked files in ``out_dir`` for raw Reddit IDs, invalid IDs, or PII."""
+    """Scan all tracked files in ``out_dir`` for raw Reddit IDs, invalid IDs, or PII.
+
+    Text files are scanned directly. ``.xlsx`` workbooks are unpacked and every
+    stored string is scanned (plus the same identifier checks as CSVs). Any
+    other file that cannot be decoded as UTF-8 is reported as a violation
+    rather than skipped, so an opaque binary can never bypass the audit.
+    """
     violations: List[str] = []
     for file_path in sorted(out_dir.rglob("*")):
         if not file_path.is_file():
             continue
-        text = file_path.read_text(encoding="utf-8-sig")
         rel = file_path.relative_to(out_dir).as_posix()
+        suffix = file_path.suffix.lower()
+        id_rows: List[Dict[str, str]] = []
+        if suffix in _XLSX_SCAN_SUFFIXES:
+            try:
+                text = _xlsx_text_for_pii_scan(file_path)
+                id_rows = read_annotation_xlsx(file_path)
+            except (zipfile.BadZipFile, ET.ParseError, KeyError) as exc:
+                violations.append(f"{rel}:unreadable_workbook:{type(exc).__name__}")
+                continue
+        else:
+            try:
+                text = file_path.read_text(encoding="utf-8-sig")
+            except UnicodeDecodeError:
+                violations.append(f"{rel}:unscannable_binary_file")
+                continue
+            if suffix == ".csv":
+                with file_path.open("r", encoding="utf-8-sig", newline="") as handle:
+                    id_rows = list(csv.DictReader(handle))
         if _RAW_REDDIT_ID_RE.search(text):
             violations.append(f"{rel}:raw_reddit_id_found")
         if _USER_HANDLE_RE.search(text):
@@ -1132,26 +1183,24 @@ def verify_zero_pii_and_raw_ids(out_dir: Path = DEFAULT_OUT_DIR) -> List[str]:
         if _PHONE_IN_RE.search(text):
             violations.append(f"{rel}:phone_number_found")
 
-        # Structural check on CSV identifier columns to catch bare base36 or unhashed IDs
-        if file_path.suffix.lower() == ".csv":
-            with file_path.open("r", encoding="utf-8-sig", newline="") as handle:
-                for row in csv.DictReader(handle):
-                    doc_id = (row.get("document_id") or "").strip()
-                    post_id = (row.get("post_id") or "").strip()
-                    cmt_id = (row.get("comment_id") or "").strip()
-                    par_id = (row.get("parent_comment_id") or "").strip()
-                    if doc_id and not _VALID_DOC_ID_RE.fullmatch(doc_id):
-                        violations.append(f"{rel}:unpseudonymized_document_id:{doc_id}")
-                        break
-                    if post_id and not _VALID_POST_ID_RE.fullmatch(post_id):
-                        violations.append(f"{rel}:unpseudonymized_post_id:{post_id}")
-                        break
-                    if cmt_id and not _VALID_CMT_ID_RE.fullmatch(cmt_id):
-                        violations.append(f"{rel}:unpseudonymized_comment_id:{cmt_id}")
-                        break
-                    if par_id and not _VALID_CMT_ID_RE.fullmatch(par_id):
-                        violations.append(f"{rel}:unpseudonymized_parent_comment_id:{par_id}")
-                        break
+        # Structural check on CSV / workbook identifier columns to catch bare base36 or unhashed IDs
+        for row in id_rows:
+            doc_id = (row.get("document_id") or "").strip()
+            post_id = (row.get("post_id") or "").strip()
+            cmt_id = (row.get("comment_id") or "").strip()
+            par_id = (row.get("parent_comment_id") or "").strip()
+            if doc_id and not _VALID_DOC_ID_RE.fullmatch(doc_id):
+                violations.append(f"{rel}:unpseudonymized_document_id:{doc_id}")
+                break
+            if post_id and not _VALID_POST_ID_RE.fullmatch(post_id):
+                violations.append(f"{rel}:unpseudonymized_post_id:{post_id}")
+                break
+            if cmt_id and not _VALID_CMT_ID_RE.fullmatch(cmt_id):
+                violations.append(f"{rel}:unpseudonymized_comment_id:{cmt_id}")
+                break
+            if par_id and not _VALID_CMT_ID_RE.fullmatch(par_id):
+                violations.append(f"{rel}:unpseudonymized_parent_comment_id:{par_id}")
+                break
     return violations
 
 
