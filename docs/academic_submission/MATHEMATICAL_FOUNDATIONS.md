@@ -1,7 +1,7 @@
-# Deliverable 5a — Mathematical Foundations of Reddit Community Intelligence (RCI V6.2)
+# Deliverable 5a — Mathematical Foundations of Reddit Community Intelligence (RCI V6.9)
 
-> **Document ID:** `RCI-V6.2-D5a` · **Navigation:** [← Deliverable 4 (Architecture)](./AI_ARCHITECTURE.md) · [Submission Index](./README.md) · [Deliverable 5b (Pseudocode) →](./SYSTEM_PSEUDOCODE.md)  
-> Every equation below corresponds directly to an implemented module in this repository — no generic textbook abstractions unrelated to the codebase are included.
+> **Document ID:** `RCI-V6.9-D5a` · **Navigation:** [← Deliverable 4 (Architecture)](./AI_ARCHITECTURE.md) · [Submission Index](./README.md) · [Deliverable 5b (Pseudocode) →](./SYSTEM_PSEUDOCODE.md)  
+> Every equation below corresponds directly to an implemented module in this repository — Sections 1–9 cover the deployed `v6.1.0` Studio pipeline; Section 10 documents the non-deployed `V6.6–V6.8` research extensions.
 
 ---
 
@@ -115,3 +115,14 @@ $$S_{\text{raw}}(T) = 0.42\, I_{\text{succ}} + 0.24\, r_{\text{best}} + 0.14\, \
 $$S_{\text{resolution}}(T) = \begin{cases} \text{clip}(S_{\text{raw}}(T),\, 0,\, 1), & I_{\text{succ}} = 1 \\ \min(\text{clip}(S_{\text{raw}}(T),\, 0,\, 1),\; 0.58), & I_{\text{succ}} = 0 \end{cases}$$
 $$\text{confidence}(T) = \text{clip}\!\left(0.30 + 0.40\,\min(1,\, n_T/6) + 0.30\,\min(1,\, |\mathcal{E}_T|/4),\; 0.15,\; 0.96\right)$$
 Discussion volume $n_T$ enters **only** the confidence volume guard and can never inflate $S_{\text{resolution}}(T)$.
+
+---
+
+## 10. Experimental Research Track Extensions (`V6.6–V6.8` · Non-Deployed)
+**Implementation:** `ml/experiments/v6_programme/v66_architecture.py`, `ml/models/embedding_classifiers.py`, `ml/experiments/v6_programme/run_v68_multiseed_ensemble.py`
+
+1. **Bounded Tanh Gated Reply-Context Fusion (`GatedReplyContextClassifier`, V6.6):** Given reply-masked pooled state $\mathbf{h}_{\text{reply}}$ and parent-masked state $\mathbf{h}_{\text{parent}}$ over `[CLS] reply [SEP] parent [SEP]`, a zero-initialized learnable scalar $\alpha$ bounds parent contrast injection so parent affect cannot overwhelm reply stance:
+   $$\mathbf{h}_{\text{fused}} = \mathbf{h}_{\text{reply}} + g(\alpha)\cdot\left(\mathbf{h}_{\text{reply}} - \mathbf{h}_{\text{parent}}\right), \qquad g(\alpha) = 0.30\,\tanh(\alpha)$$
+2. **Feature-Gated Lexical + Tri-Encoder Fusion (`HybridGatedTFIDFEmbeddingMLP`, V6.7):** Mean-centered unit-L2 embeddings from `E5-Small (384d)`, `MuRIL-DAPT-10x (768d)`, and `XLM-R-DAPT-10x (768d)` ($\mathbf{e}_{\text{tri}} \in \mathbb{R}^{1920}$) are projected alongside fold-fit SVD-128 TF-IDF features $\mathbf{v}_{\text{lex}}$ via a sigmoid instance gate $\boldsymbol{\gamma} = \sigma(W_g[\mathbf{h}_{\text{lex}} \,\|\, \mathbf{h}_{\text{emb}}] + \mathbf{b}_g)$:
+   $$\mathbf{h}_{\text{hyb}} = \boldsymbol{\gamma} \odot \mathbf{h}_{\text{lex}} + (1 - \boldsymbol{\gamma}) \odot \mathbf{h}_{\text{emb}}$$
+3. **Outer-Fold-Isolated Simplex Ensembling (`fit_predict_nested_oof_stacker`, V6.6–V6.8):** Across $M$ base learners (up to `77` models/task in V6.8 `tri_neural_emb_77m`), ensemble weights $\mathbf{w} \in \Delta^{M-1}$ ($w_m \ge 0$, $\sum_m w_m = 1$) and multi-label thresholds $\boldsymbol{\tau} \in [0.30, 0.70]^L$ are selected strictly on inner folds prior to outer-fold OOF and single-pass frozen-test evaluation.

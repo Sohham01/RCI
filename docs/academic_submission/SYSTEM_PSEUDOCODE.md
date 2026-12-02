@@ -1,13 +1,13 @@
-# Deliverable 5b — Complete RCI V6.2 System Pseudocode
+# Deliverable 5b — Complete RCI V6.9 System Pseudocode
 
-> **Document ID:** `RCI-V6.2-D5b` · **Navigation:** [← Deliverable 5a (Math)](./MATHEMATICAL_FOUNDATIONS.md) · [Submission Index](./README.md) · [Deliverable 6 (Insight Report) →](./FINAL_INSIGHT_REPORT.md)  
-> This pseudocode documents the **exact implemented V6.2 pipeline** in this repository (module names and artifacts match actual repository files).
+> **Document ID:** `RCI-V6.9-D5b` · **Navigation:** [← Deliverable 5a (Math)](./MATHEMATICAL_FOUNDATIONS.md) · [Submission Index](./README.md) · [Deliverable 6 (Insight Report) →](./FINAL_INSIGHT_REPORT.md)  
+> Stages 1–6 document the exact **deployed `v6.1.0` Studio pipeline**; Stage 7 documents the **V6.9 zero-PII incremental human batch intake & blind `Test-V2` workflow**.
 
 ---
 
 ```text
 ================================================================================
-ALGORITHM 1: RCI V6 END-TO-END COMMUNITY INTELLIGENCE PIPELINE
+ALGORITHM 1: RCI END-TO-END COMMUNITY INTELLIGENCE PIPELINE (STUDIO v6.1.0)
 ================================================================================
 INPUT:
   Corpus C = {posts P_1..P_365, comments c_1..c_3557 with parent_reddit_id, created_at}
@@ -59,12 +59,10 @@ Module: ml/topics/bertopic/{embeddings.py, pipeline.py, evaluation.py, registry.
      // Explicitly preserve -1 outliers; never force K=10
      metrics <- evaluate_topic_model(eligible_docs, topics, keywords, languages, E_mat)
      REGISTER run in ml/artifacts/topic_models/registry.json
-4. SELECT bertopic_v1 via multi-metric profile (NPMI, UMass, diversity, centroid cosine,
-   size entropy balance, outlier rate, multilingual probe accuracy) -> bertopic_e5_small_raw
-5. RUN 3-seed (42, 101, 202) & 80%-subsample stability checks (ARI, NMI)
-6. EXTRACT hierarchical_topics(eligible_docs) + human_review_sample.csv
+4. SELECT bertopic_v1 via multi-metric profile -> bertopic_e5_small_raw (35 topics, 1,320 outliers)
+5. RUN 7-seed stability check (42, 101, 202, 303, 404, 505, 606 -> mean ARI 0.43) + 80% subsample check
+6. EXTRACT hierarchical_topics(eligible_docs) + human_review_sample.csv (4.51/5.0 coherence)
 7. SAVE SafeTensors model -> ml/artifacts/topic_models/bertopic_v1/
-   VERIFY load() + transform() round-trip
    EMIT compact serving JSON -> ml/artifacts/live_corpus/bertopic_v1_topics.json
 
 --------------------------------------------------------------------------------
@@ -72,7 +70,7 @@ STAGE 3: STRICTLY INDUCTIVE 5-TASK SUPERVISED CLASSIFICATION (OFFLINE TRAINING)
 Module: ml/experiments/v5_optimization/ + backend/build_live_corpus_artifacts.py
 --------------------------------------------------------------------------------
 1. EXCLUDE all 44 frozen-test & same-title threads (749 comments) from DAPT -> 0 overlap
-2. TRAIN ##-aligned WWM DAPT on 2,135 unlabeled train docs (8 epochs, RTX 4060 bf16)
+2. TRAIN ##-aligned WWM DAPT on 2,135 unlabeled train docs (8 epochs, RTX 4060 bf16; ppl 88.3 -> 25.2)
 3. PARTITION trainval_v1 (n = 367) into 5 post_id-grouped folds (zero thread leakage)
 4. FOR task in {issue, sentiment, emotion, response, solution}:
      IF task == "issue":
@@ -84,9 +82,9 @@ Module: ml/experiments/v5_optimization/ + backend/build_live_corpus_artifacts.py
        loss <- CE_weighted (sentiment) / ASL (emotion)
      ELSE IF task in {"response", "solution"}:
        input_format <- [CLS] comment [SEP]
-       backbone <- muril_dapt_wwm or xlm-roberta-base (OOF-selected); loss <- CE_weighted
+       backbone <- xlm-roberta-base (zero DAPT); loss <- CE_weighted
      COLLECT 5-fold OOF logits -> FIT bounded thresholds [0.30,0.70] & OOF Platt calibration
-     // STRICT GOVERNANCE: Report OOF-only selection scores on frozen test (n=92)
+     // STRICT GOVERNANCE: Report 64.62% strict 3-seed headline; flag 65.59%* as POST-HOC
 5. INFER over all 3,557 corpus comments -> ml/artifacts/live_corpus/predictions.json
 
 --------------------------------------------------------------------------------
@@ -113,7 +111,7 @@ Module: ml/linking/contextual_mapper.py
      EMIT 9-field record with verification_status = "model_inferred" + signal_breakdown
 4. FOR each issue domain I:
      CLUSTER linked solution embeddings via AgglomerativeClustering(metric="cosine",
-             linkage="average", distance_threshold=0.14) -> semantic_solution_clusters
+             linkage="average", distance_threshold=0.14) -> 282 semantic_solution_clusters
 5. SAVE -> ml/artifacts/live_corpus/issue_solution_map_v2.json
 
 --------------------------------------------------------------------------------
@@ -151,6 +149,22 @@ Module: backend/app/services/nlp/cross_model_insights.py + backend/app/api/demo.
    Phase 4 matched solutions + Phase 5 contradictory/resolution trails + Phase 6 strict OOF audit
 3. ATTACH to every card: separated {observation, interpretation}, supporting_posts[],
    supporting_comments[], topic_refs[], issue_refs[], model_confidence, evidence_limitations
-4. SERVE via /api/demo/* to the 9-view native ES Module Studio SPA
+4. SERVE via /api/demo/* to the 10-view native ES Module Studio SPA
+
+--------------------------------------------------------------------------------
+STAGE 7 (V6.9 RESEARCH INTAKE): ZERO-PII INCREMENTAL BATCH INGESTION & TEST-V2
+Module: backend/ingest_human_annotation_batches.py
+        backend/build_test_v2_blind_package.py
+--------------------------------------------------------------------------------
+1. PARSE .xlsx/.csv via pure Python stdlib (zipfile + ElementTree), skipping template sheets
+   and ex-* worked examples; backfill empty emotion/issue formula cells from pickers AA:AF
+2. MATCH incoming threads against all 1,824 tracked corpus threads via slug + comment-body
+   intersection so existing trainval threads preserve GroupKFold(post_id) fold integrity
+3. QUARANTINE any row matching frozen Test-V1 (37 threads), V6.5 test_pool (261 threads),
+   or V1 trainval duplicates -> quarantined_rows.csv (0 test leakage)
+4. PSEUDONYMIZE all raw t1_/t3_/bare base36 IDs and reviewer names via salted SHA-256 ->
+   post_hb_XXXX / cmt_hb_XXXXX / human_reviewer_XX (id_registry.json; zero raw IDs in Git)
+5. ROUTE abstain/uncertain rows -> adjudication_queue.csv; VALIDATE labeled rows via
+   validate_pilot_annotations.py; ASSERT verify_zero_pii_and_raw_ids() == [] (including .xlsx)
 ================================================================================
 ```

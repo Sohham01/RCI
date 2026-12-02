@@ -1,6 +1,6 @@
 # Deliverable 3 — AI / NLP Prototype Guide (Application, APIs, Artifacts & Verification)
 
-> **Document ID:** `RCI-V6.2-D3` · **Status:** Verified Production Prototype (`2,204/2,204` offline tests · `16/16` Vercel zero-ML checks · Dual-theme browser QA passed)  
+> **Document ID:** `RCI-V6.9-D3` · **Status:** Verified Production Prototype (`v6.1.0` Studio · `2,247+` offline tests · `51/51` optional-ML checks · `16/16` Vercel zero-ML checks · Dual-theme browser QA passed)  
 > **Navigation:** [← Deliverable 2 (Dataset)](./DELIVERABLE_2_DATASET_PACKAGE.md) · [Submission Index](./README.md) · [Deliverable 4 (Architecture) →](./AI_ARCHITECTURE.md)
 
 ---
@@ -24,21 +24,34 @@ PYTHONPATH=backend ./backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --p
 ```
 
 ### Option C — Slim Serverless Deployment (Vercel)
+- **Live URL:** [rci-ten.vercel.app/app](https://rci-ten.vercel.app/app/)
 - **ASGI Entrypoint:** [`api/index.py`](../../api/index.py) (identical security, GZip compression, CDN `Cache-Control`, and HTML root redirect parity with [`backend/app/main.py`](../../backend/app/main.py)).
 - **Zero-ML Serving Footprint:** Root [`requirements.txt`](../../requirements.txt) installs `fastapi` + `pydantic` only (`0 MB` runtime ML libraries). Heavy offline training, embeddings, BERTopic clustering, and 5-fold Transformers emit compact read-only JSON serving artifacts under `ml/artifacts/live_corpus/`.
 
+### Option D — Offline Research & Incremental Annotation CLIs (`V6.3–V6.9`)
+```bash
+# Append new .xlsx/.csv human annotation batches with zero-PII SHA-256 pseudonymization
+PYTHONPATH=.:backend python backend/ingest_human_annotation_batches.py --inputs batch_008=path/to/batch.xlsx
+
+# Reproducibly rebuild the 25-item blind held-out Test-V2 package from untouched test_pool threads
+PYTHONPATH=.:backend python backend/build_test_v2_blind_package.py
+
+# Launch local loopback-only Annotation Studio (127.0.0.1:8765)
+python backend/run_annotation_studio.py --host 127.0.0.1 --port 8765
+```
+
 ---
 
-## 2. Repository Structure (Core V6.2 Modules)
+## 2. Repository Structure (`Sohham01/RCI`)
 
 ```text
-AI_Project/
+RCI/
 ├── api/index.py                                    # Slim Vercel ASGI entrypoint (GZip + Security + / -> /app)
 ├── backend/
 │   ├── app/
 │   │   ├── main.py                                 # FastAPI app + static SPA mount + GZipMiddleware
 │   │   ├── core/security.py                        # CSP, security headers & CDN Cache-Control middleware
-│   │   ├── api/demo.py                             # Read-only V6.2 Studio API (13 endpoints + compact mode)
+│   │   ├── api/demo.py                             # Read-only Studio API (13 endpoints + compact mode)
 │   │   ├── services/nlp/
 │   │   │   ├── indian_reddit_lid.py                # Pure-stdlib span LID, script separation & Romanization
 │   │   │   ├── preprocessing/
@@ -51,20 +64,28 @@ AI_Project/
 │   │   │   ├── community_intelligence.py           # Cross-IIM, cross-language & V6 live analyzer
 │   │   │   └── cross_model_insights.py             # Evidence-linked Cross-Model Insight Engine v2
 │   │   └── static/                                 # Zero-build ES Module SPA (10 views, Dusk Dark / Daylight Light, CSV/MD export)
-│   └── tests/                                      # Automated API, BERTopic, LID, linking, resolution & PII tests
+│   ├── ingest_human_annotation_batches.py          # Pure-stdlib .xlsx/.csv incremental zero-PII intake pipeline (V6.9)
+│   ├── build_test_v2_blind_package.py              # Reproducible 25-item blind Test-V2 package generator (V6.9)
+│   ├── test_app_startup.py                         # App boot, static asset & health contract tests
+│   └── tests/                                      # Full offline API, BERTopic, LID, linking, resolution, V6.3–V6.9 & PII tests
 ├── data/
-│   ├── live_corpus/corpus.json                     # 365 anonymized threads, 3,557 comments (v6.1.0)
-│   └── annotations/                                # Tracked human evaluation sets (V1 459, LID 84, Pairs 64, Res 40, BERTopic 35)
+│   ├── live_corpus/corpus.json                     # 365 anonymized threads, 3,557 comments (Studio v6.1.0)
+│   ├── corpus_v6_3..corpus_v6_5/                   # Expanded leak-free research corpus (1,824 threads / 25,160 comments, 6:1 split)
+│   └── annotations/                                # Tracked V1 (459), V6.9 batches (508), dev eval sets & 707 blind items
 ├── ml/
 │   ├── topics/bertopic/                            # Modular BERTopic v1 (config, embeddings, pipeline, eval, registry)
 │   ├── linking/
 │   │   ├── contextual_mapper.py                    # Multilingual E5 + negation-aware mapper + agglomerative clusters
 │   │   └── resolution_engine.py                    # 8-signal explainable unresolved-issue engine
-│   ├── experiments/v6_programme/                   # Reproducible V6 evaluation & ablation runners
+│   ├── models/                                     # LogReg, ANN, TextCNN, XGBoost, BiGRU, Keras-MT, Embedding/Hybrid MLP, MuRIL/XLM-R
+│   ├── experiments/v6_programme/                   # Reproducible V6.3–V6.8 experiment & ablation runners
 │   └── artifacts/
 │       ├── live_corpus/                            # Compact serving JSONs (NMF, BERTopic v1, E5 Map v2, Resolution v2, Eval, Preds)
-│       └── topic_models/                           # Local SafeTensors BERTopic v1 + registry.json (gitignored weights)
-└── docs/academic_submission/                       # Consolidated Deliverables 1–6
+│       └── v6_3..v6_8_*/                           # Tracked JSON summaries for V6.3–V6.8 experiments (zero weight commits)
+├── notebooks/RCI_V6_Prototype_Walkthrough.ipynb    # Executable walkthrough notebook with saved outputs
+└── docs/
+    ├── academic_submission/                        # Consolidated Deliverables 1–6 & Final Presentation Deck
+    └── submission/EVIDENCE_LEDGER.md               # Master figure-to-artifact traceability ledger
 ```
 
 ---
@@ -73,10 +94,10 @@ AI_Project/
 
 All read-only GET endpoints emit `Content-Encoding: gzip` (≥ 1 KB) and `Cache-Control: public, max-age=300, stale-while-revalidate=3600`.
 
-| Endpoint | Method | Wire Size (GZip) | Purpose & V6.2 Capabilities |
+| Endpoint | Method | Wire Size (GZip) | Purpose & Capabilities |
 | :--- | :---: | :---: | :--- |
 | `/` | `GET` | `0.1 KB` | Smart content negotiation: `307 → /app` for browsers (`Accept: text/html`); `200 JSON` for API clients. |
-| `/api/demo/health` | `GET` | `0.4 KB` | Liveness, corpus counts (`365` posts, `3,557` comments), and dataset version. |
+| `/api/demo/health` | `GET` | `0.4 KB` | Liveness, corpus counts (`365` posts, `3,557` comments), and dataset version (`6.1.0`). |
 | `/api/demo/summary` | `GET` | `11.4 KB` | Reconciled tally KPIs, V6 resolution summary (`resolution_v2_summary`), 4-field provenance, community network, and evidence-linked insights. |
 | `/api/demo/topics?model=nmf\|bertopic` | `GET` | `4.7 / 37.1 KB` | Backward-compatible NMF v1 default (`10` factors) + explicit **BERTopic v1** companion (`35` human-reviewed clusters, `1,320` `-1` outliers, comparison table). |
 | `/api/demo/issues` | `GET` | `15.2 KB` | 8 issue domains enriched with Multilingual-E5 matched solutions, semantic clusters, and explainable resolution verdicts. |
@@ -138,7 +159,7 @@ All read-only GET endpoints emit `Content-Encoding: gzip` (≥ 1 KB) and `Cache-
 
 ---
 
-## 5. Studio Views & SaaS Research Workflows
+## 5. Studio Views & Live Demonstration Walkthrough
 
 All 10 studio views support **Dusk Midnight (Dark)** and **Daylight Bone (Light)** themes, `Ctrl+K` keyboard command palette (with focus trap & ARIA active-descendant), shareable URL query parameters, and client-side zero-server exports (`UTF-8 BOM CSV` and `Executive Brief .md`):
 
@@ -153,17 +174,36 @@ All 10 studio views support **Dusk Midnight (Dark)** and **Daylight Bone (Light)
 9. **Compare & Lab (`#/compare`):** URL-synced (`?tab=`) Cross-IIM (`19` IIMs + `Export CSV`), Languages & NLP Benchmarks, and **V6 Live Multilingual Analyzer** with Span-LID chips and Context-Aware Slang Disambiguation Diff.
 10. **Models & Data (`#/models`):** Pipeline Integrity bar (`7/7`), Strict OOF Governance Audit stat strip, 4-architecture dumbbell chart, BERTopic vs. NMF comparison table, DAPT perplexity convergence, calibration reliability plots, inference latency profile, and 4-field Data Provenance Vault.
 
+### 5.1 Live Studio Walkthrough Screenshots (Backup Evidence for Presentation Slide 13)
+
+| Demo Step | Studio View | Captured Evidence |
+|---|---|---|
+| **Step 1 — Overview** | Corpus KPIs, Cross-Model Findings & Insight Export | ![Studio Overview](../demo_screenshots/overview-v3-desktop.png) |
+| **Step 2 — Topic Map** | NMF v1 vs. BERTopic v1 (`35` clusters, `-1` outliers) | ![Studio Topic Map](../demo_screenshots/step2-topics-bertopic.png) |
+| **Step 3 — Issues & Discussions** | 8-Domain Issue Ledger & Deep Dive Inspector | ![Studio Issues](../demo_screenshots/step3-issues.png) |
+| **Step 4 — Live Multilingual Analyzer** | Span-LID & Context-Aware Slang Disambiguation | ![Studio Compare Lab](../demo_screenshots/step4-compare-lab.png) |
+| **Step 5 — Models & Data** | 4-Architecture Frozen Test & Strict OOF Governance | ![Studio Models](../demo_screenshots/step5-models.png) |
+| **Step 6 — Thread Issue–Solution Links** | `post_0185` Reply Tree & Contextual Links | ![Studio Thread Audit](../demo_screenshots/step6-thread-post0185.png) |
+| **Step 7 — Resolution Evidence** | 8-Signal Verdict Matrix & Contradiction Queue | ![Studio Resolution](../demo_screenshots/step7-resolution.png) |
+
 ---
 
 ## 6. Automated Verification Suite
 
 ```bash
-# Full offline workspace test suite (2,204 passed, 0 failed, 973 subtests passed)
-pytest -q --ignore=ml/experiments --ignore=backend/test_migrations_postgres.py
+# Full offline backend test suite (2,247+ passed, 0 failed, 973 subtests passed)
+PYTHONPATH=.:backend pytest backend/ --ignore=backend/test_migrations_postgres.py -q
 
-# Targeted V6 pipeline, linking, resolution & API contract tests
-PYTHONPATH=backend pytest backend/tests/test_bertopic_pipeline.py backend/tests/test_phase4_phase5_linking_resolution.py backend/tests/test_demo_api.py backend/test_app_startup.py -q
+# Targeted Studio, BERTopic, linking/resolution, V6.8 multi-seed & V6.9 intake/Test-V2 tests
+PYTHONPATH=.:backend pytest \
+  backend/test_app_startup.py \
+  backend/tests/test_bertopic_pipeline.py \
+  backend/tests/test_phase4_phase5_linking_resolution.py \
+  backend/tests/test_demo_api.py \
+  backend/tests/test_v68_multiseed_ensemble.py \
+  backend/tests/test_human_annotation_intake_v69.py \
+  backend/tests/test_test_v2_blind_package.py -q
 ```
 
 - **Slim Vercel Zero-ML Audit:** All `16 / 16` endpoints on [`api/index.py`](../../api/index.py) verified HTTP `200` (and `307 → /app` for HTML root requests) with zero ML packages installed at serving time.
-- **Dual-Theme Browser QA:** Verified across both Dusk Dark and Daylight Bone Light modes (`0` console errors, `0` HTTP ≥ 400 requests).
+- **Dual-Theme Browser QA & CI Hygiene:** Verified across Dusk Dark and Daylight Bone Light modes (`0` console errors, `0` HTTP ≥ 400 requests) and enforced on every push/PR in [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml).

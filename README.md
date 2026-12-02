@@ -238,7 +238,7 @@ backend/
     static/                            # Dusk / Daylight interactive studio & SVG visualizations (zero JS build step)
   alembic/                             # Linear PostgreSQL migration history
   annotation_studio_ui/                # Local loopback human annotation workbench UI
-  tests/                               # 2,242 offline + 46 optional-ML unit, contract, benchmark, security & PII tests
+  tests/                               # 2,249 backend + 53 optional-ML/V6.9 unit, contract, benchmark, security & PII tests
   build_live_corpus_artifacts.py       # Reproducible 100%-real DAPT MLM + 4-arch benchmark + calibration + error analysis builder
 data/
   annotations/real_reddit_labeled_v1/  # Tracked 459 curated real anonymized Reddit comments across 200 threads (0 synthetic rows)
@@ -264,17 +264,18 @@ docs/
 
 ## Academic Deliverables & Research Reports
 
-The complete, consolidated academic submission package lives in [**`docs/academic_submission/`**](docs/academic_submission/README.md), organized cleanly across all six required deliverables with verified V6.2 metrics and zero fabricated evaluations:
+The complete, consolidated academic submission package lives in [**`docs/academic_submission/`**](docs/academic_submission/README.md), synchronized to **V6.9** with every quantitative figure traced verbatim in [**`docs/submission/EVIDENCE_LEDGER.md`**](docs/submission/EVIDENCE_LEDGER.md):
 
 | Deliverable | Document | Status | Contents |
 | :---: | :--- | :---: | :--- |
-| **D1** | [**Real-Life Scenario Video Package**](docs/academic_submission/DELIVERABLE_1_VIDEO_PACKAGE.md) | Script & Storyboard Ready | Complete 3m 15s voiceover script, 6-scene storyboard & live Studio shot list *(MP4 capture pending)* |
-| **D2** | [**Reddit Dataset & Provenance Package**](docs/academic_submission/DELIVERABLE_2_DATASET_PACKAGE.md) | Complete | Schemas, data dictionary, 4-field provenance authorizations, taxonomies & all 7 tracked evaluation sets |
-| **D3** | [**AI / NLP Prototype Guide**](docs/academic_submission/DELIVERABLE_3_PROTOTYPE_GUIDE.md) | Complete | Docker / local / Vercel guides, 13-endpoint API reference, human-reviewed BERTopic I/O & 10 Studio views |
-| **D4** | [**AI System Architecture (16 Sections)**](docs/academic_submission/AI_ARCHITECTURE.md) | Complete | Full end-to-end architecture from ingestion and multilingual NLP to linking, resolution & deployment |
-| **D5a** | [**Mathematical Foundations**](docs/academic_submission/MATHEMATICAL_FOUNDATIONS.md) | Complete | Exact equations mapped to repository code (TF-IDF, NMF, E5, BERTopic, HDBSCAN, ASL, Platt, linking, resolution) |
-| **D5b** | [**System Pseudocode**](docs/academic_submission/SYSTEM_PSEUDOCODE.md) | Complete | End-to-end implemented pipeline pseudocode matching actual repository modules and artifacts |
-| **D6** | [**Final Community Insight Report (Q1–Q9)**](docs/academic_submission/FINAL_INSIGHT_REPORT.md) | Complete | Evidence-linked answers to all 9 research questions separating model observations from human benchmarks |
+| **D1** | [**Real-Life Scenario Video Package**](docs/academic_submission/DELIVERABLE_1_VIDEO_PACKAGE.md) | Video Ready + Script & Storyboard | Complete 3m 15s voiceover script, 6-scene storyboard & live Studio shot list *(final video recorded)* |
+| **D2** | [**Reddit Dataset & Provenance Package**](docs/academic_submission/DELIVERABLE_2_DATASET_PACKAGE.md) | Complete (V6.9) | Schemas, data dictionary, 4-field provenance authorizations, V6.1 Studio (`365/3,557`) + V6.5 research (`1,824/25,160`) corpora, V6.9 `508` batches & `707` blind items |
+| **D3** | [**AI / NLP Prototype Guide**](docs/academic_submission/DELIVERABLE_3_PROTOTYPE_GUIDE.md) | Complete (V6.9) | Docker / local / Vercel guides, 13-endpoint API reference, 10 Studio views, 7 walkthrough screenshots & executed notebook |
+| **D4** | [**AI System Architecture (17 Sections)**](docs/academic_submission/AI_ARCHITECTURE.md) | Complete (V6.9) | End-to-end architecture from ingestion and multilingual NLP to linking, resolution, V6.3–V6.9 research track & zero-ML deployment |
+| **D5a** | [**Mathematical Foundations**](docs/academic_submission/MATHEMATICAL_FOUNDATIONS.md) | Complete (V6.9) | Exact equations mapped to repository code (TF-IDF, NMF, E5, BERTopic, HDBSCAN, ASL, Platt, linking, resolution, V6.6–V6.8 fusion & ensembling) |
+| **D5b** | [**System Pseudocode**](docs/academic_submission/SYSTEM_PSEUDOCODE.md) | Complete (V6.9) | 7-stage end-to-end pipeline pseudocode matching actual repository modules, V6.9 zero-PII intake & `Test-V2` blind generator |
+| **D6** | [**Final Community Insight Report (Q1–Q9)**](docs/academic_submission/FINAL_INSIGHT_REPORT.md) | Complete (V6.9) | Evidence-linked answers to all 9 research questions separating `MODEL-INFERRED` observations from human benchmarks |
+| **Deck & Audit** | [**Final Presentation (Dec 2026 PDF)**](docs/academic_submission/RCI_Final_Presentation_Dec2026.pdf) · [**Evidence Ledger**](docs/submission/EVIDENCE_LEDGER.md) | Complete (V6.9) | 20-slide final presentation deck, 8-page [team speaker guide](docs/academic_submission/RCI_V6_Team_Presentation_Guide.pdf), and slide-by-slide artifact ledger |
 
 ### Supporting V6 Technical Audits & Policies
 
